@@ -3,1123 +3,1220 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>JW Reformas & Construções | Reforma e Manutenção Predial com Segurança</title>
-  <meta name="description" content="Especialistas em pintura de fachada, restauração predial e reformas corporativas em Porto Alegre/RS. Equipe certificada NR-35, prazo garantido e alto padrão de acabamento. Solicite um orçamento!"/>
-  <meta property="og:title" content="JW Reformas & Construções | Alto Padrão em Obras"/>
-  <meta property="og:description" content="Soluções completas em pintura de fachada, restauração e manutenção predial para empresas, condomínios e residências."/>
-  <meta property="og:image" content="https://jwreformas.com.br/wp-content/uploads/2026/01/380ebdfbbab432731c2ec5445fdd2dbb5cc9540a.jpg"/>
-  <meta name="theme-color" content="#080b10"/>
-
+  <title>JW Reformas & Construções | Especialistas em Obras de Alto Padrão</title>
+  <meta name="description" content="JW Reformas & Construções — Pintura de fachada, manutenção predial e obras corporativas em Porto Alegre/RS. Equipe certificada NR-35, prazo garantido e acabamento impecável."/>
+  <meta property="og:title" content="JW Reformas & Construções"/>
+  <meta property="og:image" content="image/WhatsApp-Image-2025-06-12-at-00.51.59-1-1536x746.jpeg"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet"/>
-
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
   <style>
-    /* ══ RESET ══ */
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    img { display: block; max-width: 100%; }
-    a   { text-decoration: none; }
-
-    /* ══ TOKENS ══ */
-    :root {
-      --bg:          #080b10;
-      --bg2:         #0d1117;
-      --bg3:         #111827;
-      --glass:       rgba(255,255,255,0.04);
-      --glass-b:     rgba(255,255,255,0.08);
-      --gold:        #c9a84c;
-      --gold-l:      #e8c97a;
-      --gold-d:      #9e7a2a;
-      --white:       #f5f5f0;
-      --muted:       #6b7280;
-      --light:       #9ca3af;
-      --green:       #25D366;
-      --orange:      #f97316;
-      --r:           10px;
-    }
-
-    html { scroll-behavior: smooth; font-size: 16px; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--white);
-      overflow-x: hidden;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* ══ URGENCY BAR ══ */
-    #urgency-bar {
-      background: linear-gradient(90deg, var(--orange), #dc2626);
-      text-align: center;
-      padding: 0.6rem 1rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      color: #fff;
-    }
-    #urgency-bar strong { text-decoration: underline; }
-
-    /* ══ NAVBAR ══ */
-    nav {
-      position: sticky;
-      top: 0; left: 0; right: 0;
-      z-index: 200;
-      padding: 1rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      background: rgba(8,11,16,0.75);
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
-      border-bottom: 1px solid var(--glass-b);
-      transition: background 0.3s, box-shadow 0.3s;
-    }
-
-    nav.scrolled {
-      background: rgba(8,11,16,0.97);
-      box-shadow: 0 2px 24px rgba(0,0,0,.45);
-    }
-
-    .nav-logo { display: flex; align-items: center; gap: .6rem; }
-    .nav-logo img { height: 42px; object-fit: contain; filter: brightness(1.15); }
-
-    .nav-links { display: flex; gap: 1.8rem; list-style: none; align-items: center; }
-    .nav-links a {
-      color: var(--light);
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      transition: color .25s;
-    }
-    .nav-links a:hover { color: var(--gold); }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: .45rem;
-      background: var(--green);
-      color: #fff !important;
-      font-size: 0.82rem !important;
-      font-weight: 700 !important;
-      padding: 0.55rem 1.2rem;
-      border-radius: var(--r);
-      white-space: nowrap;
-      transition: background .2s, transform .2s, box-shadow .2s !important;
-      box-shadow: 0 0 18px rgba(37,211,102,.25);
-    }
-    .nav-cta:hover {
-      background: #1fbd5b !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 6px 22px rgba(37,211,102,.4) !important;
-    }
-
-    .nav-hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-    }
-    .nav-hamburger span {
-      display: block;
-      width: 24px; height: 2px;
-      background: var(--light);
-      border-radius: 2px;
-      transition: .3s;
-    }
-
-    /* ══ BUTTONS ══ */
-    .btn-wa {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: .6rem;
-      background: var(--green);
-      color: #fff;
-      font-family: 'Inter', sans-serif;
-      font-size: 1rem;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      padding: 1rem 2rem;
-      border-radius: var(--r);
-      border: none;
-      cursor: pointer;
-      transition: background .2s, transform .2s, box-shadow .2s;
-      box-shadow: 0 4px 20px rgba(37,211,102,.3);
-      width: 100%;
-      max-width: 420px;
-    }
-    .btn-wa:hover { background:#1fbd5b; transform:translateY(-2px); box-shadow:0 8px 30px rgba(37,211,102,.45); }
-
-    .btn-orange { background: var(--orange); box-shadow: 0 4px 20px rgba(249,115,22,.3); }
-    .btn-orange:hover { background:#ea580c; box-shadow:0 8px 30px rgba(249,115,22,.45); }
-
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-d) 100%);
-      color: #060a0f;
-      box-shadow: 0 4px 20px rgba(201,168,76,.3);
-    }
-    .btn-gold:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(201,168,76,.5); }
-
-    /* ══ SECTION HELPERS ══ */
-    section { padding: 5.5rem 1.5rem; }
-    .s-alt   { background: var(--bg2); }
-    .s-alt2  { background: var(--bg3); }
-    .container { max-width: 1140px; margin: 0 auto; }
-
-    .sec-label {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.8rem;
-    }
-
-    .sec-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 4.5vw, 3rem);
-      font-weight: 900;
-      color: var(--white);
-      line-height: 1.12;
-      letter-spacing: -0.02em;
-      margin-bottom: .9rem;
-    }
-
-    .sec-divider {
-      width: 52px; height: 2px;
-      background: linear-gradient(90deg, var(--gold), transparent);
-      margin-bottom: 2.5rem;
-    }
-
-    .sec-sub {
-      font-size: 1rem;
-      color: rgba(245,245,240,.65);
-      line-height: 1.75;
-      max-width: 600px;
-    }
-
-    .center { text-align: center; }
-    .center .sec-sub   { margin: 0 auto; }
-    .center .sec-divider { margin-left: auto; margin-right: auto; }
-
-    /* ══ HERO ══ */
-    #hero {
-      position: relative;
-      min-height: 100svh;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      padding: 7rem 1.5rem 4rem;
-    }
-
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      background-image: url('https://jwreformas.com.br/wp-content/uploads/2026/01/380ebdfbbab432731c2ec5445fdd2dbb5cc9540a.jpg');
-      background-size: cover;
-      background-position: center 30%;
-      animation: kzoom 18s ease-in-out infinite alternate;
-    }
-
-    @keyframes kzoom {
-      from { transform: scale(1.04); }
-      to   { transform: scale(1.10); }
-    }
-
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        135deg,
-        rgba(8,11,16,.88) 0%,
-        rgba(8,11,16,.72) 55%,
-        rgba(8,11,16,.55) 100%
-      );
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 780px;
-      animation: fadeUp .9s ease-out both;
-    }
-
-    @keyframes fadeUp {
-      from { opacity:0; transform:translateY(36px); }
-      to   { opacity:1; transform:translateY(0); }
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      padding: .38rem 1rem;
-      border: 1px solid rgba(201,168,76,.35);
-      border-radius: 50px;
-      background: rgba(201,168,76,.08);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 1.4rem;
-    }
-
-    .hero-badge::before {
-      content: '';
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      background: var(--green);
-      animation: blink 1.8s infinite;
-    }
-
-    @keyframes blink {
-      0%,100%{opacity:1;}50%{opacity:.25;}
-    }
-
-    #hero h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.2rem, 6vw, 3.8rem);
-      font-weight: 900;
-      color: var(--white);
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.1rem;
-    }
-
-    #hero h1 em {
-      font-style: normal;
-      background: linear-gradient(135deg, var(--gold-l), var(--gold));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    #hero h2 {
-      font-size: clamp(.95rem, 2vw, 1.15rem);
-      font-weight: 400;
-      color: rgba(245,245,240,.75);
-      line-height: 1.75;
-      max-width: 600px;
-      margin-bottom: 2.2rem;
-    }
-
-    .hero-cta-group {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: .85rem;
-    }
-
-    .trust-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .5rem 1.2rem;
-    }
-
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: .4rem;
-      color: rgba(245,245,240,.72);
-      font-size: .8rem;
-      font-weight: 500;
-    }
-
-    .trust-item svg { color: #4ade80; flex-shrink:0; }
-
-    .hero-scroll {
-      position: absolute;
-      bottom: 2rem; left: 50%;
-      transform: translateX(-50%);
-      display: flex; flex-direction: column; align-items: center; gap: .35rem;
-      color: rgba(245,245,240,.35);
-      font-size: .7rem; letter-spacing: .18em; text-transform: uppercase;
-      animation: bounce 2.5s infinite;
-    }
-
-    @keyframes bounce {
-      0%,100%{transform:translateX(-50%) translateY(0);}
-      50%{transform:translateX(-50%) translateY(8px);}
-    }
-
-    /* ══ STATS ══ */
-    .stats-wrap {
-      background: linear-gradient(135deg, rgba(201,168,76,.07) 0%, transparent 70%);
-      border-top: 1px solid var(--glass-b);
-      border-bottom: 1px solid var(--glass-b);
-      padding: 3rem 1.5rem;
-    }
-
-    .stats-grid {
-      max-width: 900px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4,1fr);
-      gap: 1rem;
-      text-align: center;
-    }
-
-    .stat-num {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.6rem;
-      font-weight: 900;
-      background: linear-gradient(135deg, var(--gold-l), var(--gold));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      line-height: 1;
-    }
-
-    .stat-lbl {
-      font-size: .75rem;
-      font-weight: 600;
-      color: var(--light);
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      margin-top: .4rem;
-    }
-
-    /* ══ SERVICES ══ */
-    .svc-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 1.5rem;
-      margin-top: 2.8rem;
-    }
-
-    .svc-card {
-      border-radius: 16px;
-      overflow: hidden;
-      background: var(--glass);
-      border: 1px solid var(--glass-b);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      transition: transform .35s, box-shadow .35s;
-    }
-
-    .svc-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 20px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(201,168,76,.18);
-    }
-
-    .svc-img-wrap { position:relative; height:220px; overflow:hidden; }
-    .svc-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform .6s; }
-    .svc-card:hover .svc-img-wrap img { transform:scale(1.06); }
-    .svc-img-overlay {
-      position:absolute; inset:0;
-      background: linear-gradient(to top, rgba(8,11,16,.85) 0%, transparent 60%);
-    }
-
-    .svc-body { padding: 1.6rem; }
-
-    .svc-tag {
-      display: inline-flex; align-items: center; gap: .35rem;
-      font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--gold); margin-bottom: .55rem;
-    }
-
-    .svc-body h3 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.2rem; font-weight: 700;
-      color: var(--white); margin-bottom: .65rem;
-    }
-
-    .svc-body p { font-size: .875rem; color: rgba(245,245,240,.6); line-height: 1.75; }
-
-    .svc-line {
-      width: 36px; height: 2px;
-      background: var(--gold);
-      margin-bottom: .9rem;
-      transition: width .4s;
-    }
-    .svc-card:hover .svc-line { width: 60px; }
-
-    /* Mid CTA */
-    .mid-cta {
-      text-align: center;
-      margin-top: 2.8rem;
-    }
-    .mid-cta small {
-      display: block;
-      margin-top: .55rem;
-      font-size: .75rem;
-      color: var(--muted);
-    }
-
-    /* ══ WHY US ══ */
-    .why-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-      margin-top: 1.5rem;
-    }
-
-    .why-img {
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 20px 60px rgba(0,0,0,.5);
-      border: 1px solid var(--glass-b);
-    }
-
-    .why-img img { width:100%; height:440px; object-fit:cover; }
-
-    .why-list { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
-
-    .why-item { display: flex; gap: 1rem; align-items: flex-start; }
-
-    .why-icon {
-      width: 42px; height: 42px; min-width: 42px;
-      border-radius: 10px;
-      background: rgba(201,168,76,.1);
-      border: 1px solid rgba(201,168,76,.2);
-      display: flex; align-items: center; justify-content: center;
-    }
-
-    .why-icon svg { color: var(--gold); }
-
-    .why-text h4 {
-      font-size: .95rem; font-weight: 700;
-      color: var(--white); margin-bottom: .2rem;
-    }
-
-    .why-text p { font-size: .85rem; color: rgba(245,245,240,.55); line-height: 1.65; }
-
-    /* ══ GALLERY ══ */
-    .gal-masonry {
-      columns: 3;
-      column-gap: 1rem;
-      margin-top: 2.8rem;
-    }
-
-    .gal-item {
-      break-inside: avoid;
-      margin-bottom: 1rem;
-      border-radius: 10px;
-      overflow: hidden;
-      position: relative;
-      cursor: pointer;
-    }
-
-    .gal-item img {
-      width: 100%;
-      display: block;
-      transition: transform .5s, filter .4s;
-    }
-
-    .gal-item:hover img { transform: scale(1.05); filter: brightness(.72); }
-
-    .gal-overlay {
-      position: absolute; inset: 0;
-      display: flex; align-items: center; justify-content: center;
-      opacity: 0;
-      background: rgba(8,11,16,.25);
-      transition: opacity .3s;
-    }
-
-    .gal-item:hover .gal-overlay { opacity: 1; }
-
-    .gal-zoom {
-      width: 50px; height: 50px;
-      border-radius: 50%;
-      border: 2px solid var(--gold);
-      background: rgba(201,168,76,.15);
-      backdrop-filter: blur(4px);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold);
-      transform: scale(.7);
-      transition: transform .3s;
-    }
-
-    .gal-item:hover .gal-zoom { transform: scale(1); }
-
-    /* ══ LIGHTBOX ══ */
-    #lightbox {
-      display: none;
-      position: fixed; inset: 0;
-      z-index: 999;
-      background: rgba(0,0,0,.93);
-      align-items: center; justify-content: center;
-      padding: 1.5rem;
-    }
-    #lightbox.open { display: flex; }
-    #lightbox img {
-      max-width: 92vw; max-height: 88vh;
-      border-radius: 8px;
-      object-fit: contain;
-    }
-    .lb-close {
-      position: fixed; top: 1rem; right: 1rem;
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      border: 1px solid rgba(255,255,255,.2);
-      background: rgba(255,255,255,.06);
-      color: #fff;
-      font-size: 1.3rem;
-      cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: background .2s;
-    }
-    .lb-close:hover { background: rgba(201,168,76,.25); }
-
-    .lb-nav {
-      position: fixed; top: 50%; transform: translateY(-50%);
-      width: 48px; height: 48px;
-      border-radius: 50%;
-      border: 1px solid rgba(255,255,255,.15);
-      background: rgba(255,255,255,.05);
-      color: #fff;
-      font-size: 1.2rem;
-      cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: background .2s, border-color .2s;
-    }
-    .lb-nav:hover { background: rgba(201,168,76,.2); border-color: rgba(201,168,76,.4); }
-    #lb-prev { left: 1rem; }
-    #lb-next { right: 1rem; }
-
-    /* ══ TESTIMONIAL ══ */
-    .testi-card {
-      max-width: 720px;
-      margin: 2.8rem auto 0;
-      background: var(--glass);
-      border: 1px solid var(--glass-b);
-      backdrop-filter: blur(28px);
-      -webkit-backdrop-filter: blur(28px);
-      border-radius: 20px;
-      padding: 2.8rem 2.5rem;
-      position: relative;
-      box-shadow: 0 24px 70px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.06);
-      text-align: center;
-    }
-
-    .testi-card::before {
-      content: '\201C';
-      position: absolute; top: 1.2rem; left: 2rem;
-      font-family: 'Playfair Display', serif;
-      font-size: 6rem; line-height: 1;
-      color: var(--gold); opacity: .15;
-    }
-
-    .testi-stars { display:flex; justify-content:center; gap:.25rem; margin-bottom:1.2rem; }
-    .testi-stars svg { color: var(--gold); }
-
-    .testi-text {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1rem, 2.2vw, 1.3rem);
-      font-style: italic;
-      color: rgba(245,245,240,.85);
-      line-height: 1.7;
-      margin-bottom: 2rem;
-    }
-
-    .testi-author {
-      display: flex; align-items: center; justify-content: center; gap: 1rem;
-    }
-
-    .testi-avatar {
-      width: 62px; height: 62px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid var(--gold);
-      box-shadow: 0 0 0 4px rgba(201,168,76,.15);
-    }
-
-    .testi-info { text-align: left; }
-    .testi-name { font-weight: 700; font-size: .95rem; color: var(--white); }
-    .testi-role { font-size: .8rem; color: var(--gold); font-weight: 500; }
-
-    /* ══ CTA FINAL ══ */
-    #cta-final {
-      background: linear-gradient(135deg, #050d1a 0%, var(--bg3) 100%);
-      border-top: 1px solid var(--glass-b);
-      padding: 5.5rem 1.5rem;
-      text-align: center;
-    }
-
-    #cta-final h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.9rem, 5vw, 3rem);
-      font-weight: 900;
-      color: var(--white);
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: .9rem;
-    }
-
-    #cta-final h2 em {
-      font-style: normal;
-      color: var(--orange);
-    }
-
-    #cta-final p {
-      font-size: 1rem;
-      color: rgba(245,245,240,.65);
-      max-width: 520px;
-      margin: 0 auto 2.4rem;
-      line-height: 1.75;
-    }
-
-    /* ══ FOOTER ══ */
-    footer {
-      background: #040810;
-      border-top: 1px solid var(--glass-b);
-      padding: 2.5rem 1.5rem;
-      text-align: center;
-    }
-
-    footer img { height: 38px; margin: 0 auto .9rem; opacity: .75; }
-
-    footer p { font-size: .78rem; color: rgba(245,245,240,.3); line-height: 1.9; }
-    footer a { color: var(--gold); }
-    footer a:hover { color: var(--gold-l); }
-
-    /* ══ FLOATING WA ══ */
-    #wa-float {
-      position: fixed;
-      bottom: 1.6rem; right: 1.6rem;
-      z-index: 300;
-      width: 58px; height: 58px;
-      border-radius: 50%;
-      background: var(--green);
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 6px 24px rgba(37,211,102,.5);
-      transition: transform .25s, box-shadow .25s;
-    }
-
-    #wa-float:hover { transform: scale(1.12); box-shadow: 0 12px 36px rgba(37,211,102,.65); }
-
-    .wa-ring {
-      position: absolute; inset: -7px;
-      border-radius: 50%;
-      border: 2px solid var(--green);
-      animation: ring 2s infinite;
-      opacity: 0;
-    }
-
-    @keyframes ring {
-      0%   { transform:scale(1);   opacity:.6; }
-      100% { transform:scale(1.7); opacity:0;  }
-    }
-
-    /* ══ SCROLL REVEAL ══ */
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity .65s ease, transform .65s ease;
-    }
-    .reveal.visible { opacity:1; transform:translateY(0); }
-    .d1 { transition-delay:.08s; }
-    .d2 { transition-delay:.16s; }
-    .d3 { transition-delay:.24s; }
-
-    /* ══ MOBILE MENU ══ */
-    .mobile-menu {
-      display: none;
-      flex-direction: column;
-      gap: 1rem;
-      padding: 1.5rem 2rem 2rem;
-      background: rgba(8,11,16,.98);
-      border-bottom: 1px solid var(--glass-b);
-    }
-
-    .mobile-menu.open { display: flex; }
-
-    .mobile-menu a {
-      color: var(--light);
-      font-size: .95rem;
-      font-weight: 500;
-      padding: .4rem 0;
-      border-bottom: 1px solid var(--glass-b);
-    }
-
-    .mobile-menu a:last-child { border-bottom: none; }
-    .mobile-menu a:hover { color: var(--gold); }
-
-    /* ══ RESPONSIVE ══ */
-    @media (max-width:1024px) {
-      .why-grid { grid-template-columns: 1fr; }
-      .why-img  { display: none; }
-    }
-
-    @media (max-width:860px) {
-      .svc-grid     { grid-template-columns: 1fr; }
-      .gal-masonry  { columns: 2; }
-      .stats-grid   { grid-template-columns: repeat(2,1fr); }
-      .nav-links    { display: none; }
-      .nav-hamburger { display: flex; }
-    }
-
-    @media (max-width:520px) {
-      section { padding: 4rem 1rem; }
-      #hero   { padding: 6.5rem 1rem 3.5rem; }
-      #hero h1 { font-size: 1.9rem; }
-      .gal-masonry  { columns: 1; }
-      .stats-grid   { grid-template-columns: repeat(2,1fr); }
-      .testi-card   { padding: 2rem 1.4rem; }
-      .btn-wa       { font-size: .9rem; padding: .9rem 1.3rem; }
-    }
+
+/* ═══════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════ */
+:root {
+  --ink:    #0a0c0f;
+  --ink2:   #141720;
+  --ink3:   #1e2330;
+  --chalk:  #f0ede8;
+  --chalk2: #d9d4cc;
+  --rust:   #c8440f;
+  --rust-l: #e05522;
+  --rust-d: #9b320a;
+  --sand:   #d9a96e;
+  --sand-l: #ecc896;
+  --mist:   rgba(240,237,232,.07);
+  --mist-b: rgba(240,237,232,.12);
+  --r:      8px;
+}
+
+/* ═══════════════════════════════════════
+   BASE
+═══════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:16px; }
+body {
+  font-family:'DM Sans', sans-serif;
+  background:var(--ink);
+  color:var(--chalk);
+  overflow-x:hidden;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img  { display:block; max-width:100%; }
+a    { text-decoration:none; color:inherit; }
+button { cursor:pointer; border:none; background:none; }
+
+/* ═══════════════════════════════════════
+   NAV
+═══════════════════════════════════════ */
+#nav {
+  position:fixed; top:0; left:0; right:0; z-index:400;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1.1rem 3rem;
+  transition:background .4s, padding .4s, box-shadow .4s;
+}
+#nav.solid {
+  background:rgba(10,12,15,.96);
+  backdrop-filter:blur(24px);
+  padding:.8rem 3rem;
+  box-shadow:0 1px 0 var(--mist-b);
+}
+.nav-logo { display:flex; align-items:center; }
+.nav-logo img { height:48px; object-fit:contain; }
+
+.nav-links { display:flex; gap:2.2rem; list-style:none; align-items:center; }
+.nav-links a {
+  font-size:.82rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:rgba(240,237,232,.55);
+  transition:color .25s;
+}
+.nav-links a:hover { color:var(--chalk); }
+
+.nav-btn {
+  display:inline-flex; align-items:center; gap:.5rem;
+  background:var(--rust);
+  color:#fff;
+  font-family:'DM Sans', sans-serif;
+  font-size:.8rem; font-weight:700;
+  letter-spacing:.06em; text-transform:uppercase;
+  padding:.6rem 1.3rem; border-radius:var(--r);
+  transition:background .2s, transform .2s, box-shadow .2s;
+  box-shadow:0 0 20px rgba(200,68,15,.3);
+}
+.nav-btn:hover { background:var(--rust-l); transform:translateY(-2px); box-shadow:0 6px 24px rgba(200,68,15,.45); }
+
+.nav-ham { display:none; flex-direction:column; gap:6px; padding:4px; }
+.nav-ham span { display:block; width:26px; height:2px; background:var(--chalk2); border-radius:2px; transition:.3s; }
+
+/* ═══════════════════════════════════════
+   MOBILE NAV DRAWER
+═══════════════════════════════════════ */
+.drawer {
+  display:none;
+  position:fixed; inset:0; z-index:390;
+  background:rgba(10,12,15,.97);
+  backdrop-filter:blur(20px);
+  flex-direction:column;
+  align-items:center; justify-content:center;
+  gap:2rem;
+  opacity:0; pointer-events:none;
+  transition:opacity .35s;
+}
+.drawer.open { display:flex; opacity:1; pointer-events:all; }
+.drawer a { font-family:'Syne',sans-serif; font-size:2rem; font-weight:700; color:var(--chalk2); letter-spacing:.04em; transition:color .2s; }
+.drawer a:hover { color:var(--rust); }
+.drawer .close-btn { position:absolute; top:1.5rem; right:2rem; font-size:2rem; color:var(--chalk2); }
+
+/* ═══════════════════════════════════════
+   HERO — SPLIT LAYOUT
+═══════════════════════════════════════ */
+#hero {
+  min-height:100svh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-left {
+  display:flex; flex-direction:column; justify-content:center;
+  padding:9rem 5rem 5rem 5rem;
+  position:relative; z-index:2;
+}
+
+.hero-tag {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-size:.72rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--rust-l);
+  margin-bottom:2rem;
+}
+.hero-tag::before { content:''; display:block; width:28px; height:1px; background:var(--rust-l); }
+
+.hero-h1 {
+  font-family:'Syne', sans-serif;
+  font-size:clamp(2.8rem, 5.5vw, 5rem);
+  font-weight:800;
+  line-height:1.02;
+  letter-spacing:-.03em;
+  color:var(--chalk);
+  margin-bottom:1.6rem;
+}
+
+.hero-h1 .accent {
+  display:block;
+  -webkit-text-stroke:1.5px var(--rust);
+  color:transparent;
+}
+
+.hero-desc {
+  font-size:1rem; font-weight:300;
+  color:rgba(240,237,232,.6);
+  line-height:1.8;
+  max-width:400px;
+  margin-bottom:2.8rem;
+}
+
+.hero-actions { display:flex; flex-direction:column; gap:1rem; align-items:flex-start; }
+
+.btn-main {
+  display:inline-flex; align-items:center; gap:.65rem;
+  background:var(--rust);
+  color:#fff;
+  font-family:'DM Sans', sans-serif;
+  font-size:.95rem; font-weight:700;
+  letter-spacing:.03em;
+  padding:.95rem 2rem; border-radius:var(--r);
+  transition:background .2s, transform .22s, box-shadow .22s;
+  box-shadow:0 4px 22px rgba(200,68,15,.35);
+}
+.btn-main:hover { background:var(--rust-l); transform:translateY(-3px); box-shadow:0 10px 32px rgba(200,68,15,.5); }
+
+.btn-ghost {
+  display:inline-flex; align-items:center; gap:.6rem;
+  color:var(--chalk2);
+  font-size:.85rem; font-weight:500;
+  letter-spacing:.04em;
+  padding:.7rem 0;
+  border-bottom:1px solid rgba(240,237,232,.2);
+  transition:color .2s, border-color .2s;
+}
+.btn-ghost:hover { color:var(--chalk); border-color:var(--chalk); }
+.btn-ghost svg { transition:transform .25s; }
+.btn-ghost:hover svg { transform:translateX(4px); }
+
+.hero-badges {
+  display:flex; gap:2rem;
+  margin-top:3.5rem;
+  padding-top:2rem;
+  border-top:1px solid var(--mist-b);
+}
+
+.badge-item { text-align:center; }
+.badge-num {
+  font-family:'Syne',sans-serif; font-size:2rem; font-weight:800;
+  color:var(--rust-l); line-height:1;
+}
+.badge-txt { font-size:.72rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:rgba(240,237,232,.45); margin-top:.25rem; }
+
+/* ── Hero Right: Image Wall ── */
+.hero-right {
+  position:relative; overflow:hidden;
+}
+
+.hero-img-main {
+  width:100%; height:100%;
+  object-fit:cover;
+  filter:brightness(.75);
+}
+
+.hero-img-chip {
+  position:absolute; bottom:2.5rem; left:-2rem;
+  width:200px; border-radius:12px; overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+  border:3px solid var(--ink2);
+  transition:transform .4s;
+}
+.hero-img-chip:hover { transform:scale(1.04) translateX(8px); }
+.hero-img-chip img { width:100%; height:160px; object-fit:cover; }
+
+.hero-line {
+  position:absolute; top:0; left:0; bottom:0;
+  width:3px;
+  background:linear-gradient(to bottom, transparent, var(--rust) 30%, var(--sand) 70%, transparent);
+}
+
+/* vertical text on hero */
+.hero-vert {
+  position:absolute; right:0; top:50%;
+  transform:translateY(-50%) rotate(90deg);
+  transform-origin:center;
+  font-size:.65rem; font-weight:500; letter-spacing:.3em; text-transform:uppercase;
+  color:rgba(240,237,232,.25);
+  white-space:nowrap;
+}
+
+/* ═══════════════════════════════════════
+   MARQUEE STRIP
+═══════════════════════════════════════ */
+.marquee-wrap {
+  background:var(--rust);
+  overflow:hidden;
+  padding:.75rem 0;
+}
+.marquee-track {
+  display:flex;
+  gap:2.5rem;
+  animation:marquee 28s linear infinite;
+  width:max-content;
+}
+.marquee-track span {
+  font-family:'Syne',sans-serif;
+  font-size:.78rem; font-weight:700;
+  letter-spacing:.2em; text-transform:uppercase;
+  color:rgba(255,255,255,.85);
+  white-space:nowrap;
+}
+.marquee-sep { color:rgba(255,255,255,.4); }
+@keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ═══════════════════════════════════════
+   ABOUT / INTRO — BENTO GRID
+═══════════════════════════════════════ */
+#sobre {
+  padding:7rem 3rem;
+  max-width:1400px; margin:0 auto;
+}
+
+.sobre-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  grid-template-rows:auto auto;
+  gap:1.2rem;
+}
+
+.bento-card {
+  border-radius:16px;
+  overflow:hidden;
+  background:var(--ink2);
+  border:1px solid var(--mist-b);
+  padding:2.2rem;
+  position:relative;
+}
+
+.bento-card.span2 { grid-column:span 2; }
+.bento-card.tall  { grid-row:span 2; }
+
+.bento-img-card {
+  padding:0;
+  background:none;
+  border:1px solid var(--mist-b);
+}
+.bento-img-card img { width:100%; height:100%; object-fit:cover; min-height:260px; }
+
+.bento-label {
+  font-size:.68rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--rust-l); margin-bottom:1rem;
+}
+
+.bento-title {
+  font-family:'Syne',sans-serif;
+  font-size:clamp(1.6rem,3vw,2.8rem);
+  font-weight:800; line-height:1.1; letter-spacing:-.02em;
+  color:var(--chalk); margin-bottom:1rem;
+}
+
+.bento-body {
+  font-size:.9rem; font-weight:300;
+  color:rgba(240,237,232,.55); line-height:1.8;
+}
+
+.bento-nr {
+  position:absolute; bottom:1.6rem; right:1.8rem;
+  font-family:'Syne',sans-serif;
+  font-size:5rem; font-weight:800; line-height:1;
+  color:rgba(240,237,232,.04);
+  user-select:none;
+}
+
+.bento-stat {
+  font-family:'Syne',sans-serif;
+  font-size:3.5rem; font-weight:800;
+  color:var(--sand);
+  line-height:1;
+  margin-bottom:.5rem;
+}
+.bento-stat-lbl {
+  font-size:.78rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:rgba(240,237,232,.4);
+}
+
+.pill {
+  display:inline-block;
+  padding:.3rem .8rem;
+  border-radius:50px;
+  font-size:.72rem; font-weight:600; letter-spacing:.06em;
+  background:rgba(200,68,15,.18);
+  color:var(--rust-l);
+  margin-top:1rem;
+}
+
+/* ═══════════════════════════════════════
+   SERVICES — HORIZONTAL SCROLL CARDS
+═══════════════════════════════════════ */
+#servicos { padding:6rem 0; }
+
+.sec-header {
+  padding:0 3rem;
+  display:flex; align-items:flex-end; justify-content:space-between;
+  margin-bottom:3rem;
+}
+
+.sec-eyebrow {
+  font-size:.68rem; font-weight:600; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--rust-l); margin-bottom:.7rem;
+}
+
+.sec-title {
+  font-family:'Syne',sans-serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:800; line-height:1.08; letter-spacing:-.025em;
+  color:var(--chalk);
+}
+
+.sec-link {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-size:.82rem; font-weight:500; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--rust-l);
+  padding-bottom:.25rem;
+  border-bottom:1px solid rgba(200,68,15,.4);
+  transition:color .2s, border-color .2s;
+  white-space:nowrap;
+}
+.sec-link:hover { color:var(--sand); border-color:var(--sand); }
+.sec-link svg { transition:transform .25s; }
+.sec-link:hover svg { transform:translateX(4px); }
+
+.svc-track {
+  display:flex; gap:1.2rem;
+  padding:0 3rem 2rem;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:none;
+  -ms-overflow-style:none;
+}
+.svc-track::-webkit-scrollbar { display:none; }
+
+.svc-card {
+  flex:0 0 360px;
+  scroll-snap-align:start;
+  border-radius:16px;
+  overflow:hidden;
+  background:var(--ink2);
+  border:1px solid var(--mist-b);
+  display:flex; flex-direction:column;
+  transition:transform .35s, box-shadow .35s;
+  cursor:default;
+}
+.svc-card:hover { transform:translateY(-6px); box-shadow:0 24px 50px rgba(0,0,0,.5); }
+
+.svc-img {
+  position:relative; height:240px; overflow:hidden;
+}
+.svc-img img {
+  width:100%; height:100%; object-fit:cover;
+  transition:transform .6s;
+}
+.svc-card:hover .svc-img img { transform:scale(1.06); }
+
+.svc-num {
+  position:absolute; top:1.2rem; left:1.4rem;
+  font-family:'Syne',sans-serif;
+  font-size:.7rem; font-weight:700; letter-spacing:.14em;
+  color:rgba(240,237,232,.7);
+  background:rgba(10,12,15,.7);
+  backdrop-filter:blur(8px);
+  padding:.25rem .7rem; border-radius:50px;
+}
+
+.svc-img-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(20,23,32,.9) 0%, transparent 55%);
+}
+
+.svc-body { padding:1.8rem; flex:1; display:flex; flex-direction:column; gap:.7rem; }
+
+.svc-icon {
+  width:38px; height:38px;
+  border-radius:10px;
+  border:1px solid rgba(200,68,15,.3);
+  background:rgba(200,68,15,.1);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--rust-l);
+}
+
+.svc-body h3 {
+  font-family:'Syne',sans-serif;
+  font-size:1.15rem; font-weight:700;
+  color:var(--chalk);
+}
+
+.svc-body p { font-size:.85rem; font-weight:300; color:rgba(240,237,232,.5); line-height:1.75; }
+
+.svc-body .svc-cta {
+  margin-top:auto;
+  display:inline-flex; align-items:center; gap:.4rem;
+  font-size:.75rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--rust-l);
+  border-bottom:1px solid rgba(200,68,15,.3);
+  padding-bottom:.2rem;
+  width:fit-content;
+  transition:color .2s, border-color .2s;
+}
+.svc-body .svc-cta:hover { color:var(--sand); border-color:var(--sand); }
+
+/* ═══════════════════════════════════════
+   PORTFOLIO — ASYMMETRIC GRID
+═══════════════════════════════════════ */
+#portfolio { padding:7rem 3rem; }
+
+.port-header { margin-bottom:3.5rem; }
+
+.port-grid {
+  display:grid;
+  grid-template-columns:repeat(12, 1fr);
+  grid-auto-rows:80px;
+  gap:.9rem;
+}
+
+.port-item {
+  border-radius:12px; overflow:hidden;
+  cursor:pointer; position:relative;
+  background:var(--ink2);
+}
+
+/* Irregular placements for uniqueness */
+.port-item:nth-child(1)  { grid-column:1/6;  grid-row:1/5; }
+.port-item:nth-child(2)  { grid-column:6/9;  grid-row:1/4; }
+.port-item:nth-child(3)  { grid-column:9/13; grid-row:1/3; }
+.port-item:nth-child(4)  { grid-column:9/13; grid-row:3/5; }
+.port-item:nth-child(5)  { grid-column:6/9;  grid-row:4/7; }
+.port-item:nth-child(6)  { grid-column:1/5;  grid-row:5/8; }
+.port-item:nth-child(7)  { grid-column:5/9;  grid-row:7/10; }
+.port-item:nth-child(8)  { grid-column:9/13; grid-row:5/9; }
+.port-item:nth-child(9)  { grid-column:1/5;  grid-row:8/11; }
+.port-item:nth-child(10) { grid-column:9/13; grid-row:9/12; }
+.port-item:nth-child(11) { grid-column:5/9;  grid-row:10/13; }
+.port-item:nth-child(12) { grid-column:1/5;  grid-row:11/14; }
+.port-item:nth-child(13) { grid-column:9/13; grid-row:12/15; }
+
+.port-item img {
+  width:100%; height:100%; object-fit:cover;
+  transition:transform .55s, filter .4s;
+}
+.port-item:hover img { transform:scale(1.06); filter:brightness(.7); }
+
+.port-overlay {
+  position:absolute; inset:0;
+  background:rgba(10,12,15,.3);
+  display:flex; align-items:flex-end;
+  padding:1.2rem;
+  opacity:0;
+  transition:opacity .35s;
+}
+.port-item:hover .port-overlay { opacity:1; }
+
+.port-overlay-zoom {
+  width:42px; height:42px;
+  border-radius:50%;
+  border:1.5px solid var(--chalk);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--chalk);
+  margin-left:auto;
+}
+
+/* ═══════════════════════════════════════
+   PROCESS / STEPS
+═══════════════════════════════════════ */
+#processo { padding:7rem 3rem; background:var(--ink2); }
+
+.process-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1.5rem;
+  margin-top:3.5rem;
+}
+
+.step {
+  position:relative;
+  padding:2rem 1.8rem;
+  border-radius:14px;
+  border:1px solid var(--mist-b);
+  background:var(--ink3);
+  transition:border-color .3s, transform .3s;
+}
+.step:hover { border-color:rgba(200,68,15,.4); transform:translateY(-4px); }
+
+.step::after {
+  content:attr(data-step);
+  position:absolute; top:1.5rem; right:1.5rem;
+  font-family:'Syne',sans-serif;
+  font-size:3.5rem; font-weight:800; line-height:1;
+  color:rgba(240,237,232,.04);
+  user-select:none;
+}
+
+.step-icon {
+  width:48px; height:48px;
+  border-radius:12px;
+  background:rgba(200,68,15,.12);
+  border:1px solid rgba(200,68,15,.25);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--rust-l);
+  margin-bottom:1.5rem;
+}
+
+.step h3 {
+  font-family:'Syne',sans-serif;
+  font-size:1rem; font-weight:700;
+  color:var(--chalk); margin-bottom:.6rem;
+}
+
+.step p { font-size:.85rem; font-weight:300; color:rgba(240,237,232,.5); line-height:1.7; }
+
+/* connector line between steps (desktop) */
+.step:not(:last-child)::before {
+  content:'';
+  position:absolute; top:2.7rem; right:-1px;
+  width:1.5rem; height:1px;
+  background:rgba(200,68,15,.3);
+  z-index:1;
+}
+
+/* ═══════════════════════════════════════
+   TESTIMONIAL — FULL-WIDTH CINEMATIC
+═══════════════════════════════════════ */
+#depoimento {
+  position:relative;
+  overflow:hidden;
+  padding:7rem 3rem;
+}
+
+.testi-bg {
+  position:absolute; inset:0;
+  background-image:url('image/IMG-20250612-WA0055.jpg');
+  background-size:cover;
+  background-position:center;
+  filter:brightness(.18) saturate(.5);
+}
+
+.testi-content {
+  position:relative; z-index:2;
+  max-width:860px;
+}
+
+.quote-mark {
+  font-family:'Syne',sans-serif;
+  font-size:7rem; line-height:.8;
+  color:var(--rust);
+  margin-bottom:1rem;
+  display:block;
+}
+
+.testi-text {
+  font-family:'DM Sans',sans-serif;
+  font-size:clamp(1.3rem,3vw,2rem);
+  font-weight:300; font-style:italic;
+  color:var(--chalk);
+  line-height:1.55;
+  margin-bottom:2.5rem;
+}
+
+.testi-author {
+  display:flex; align-items:center; gap:1.2rem;
+}
+
+.testi-avatar {
+  width:60px; height:60px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid var(--rust);
+}
+
+.testi-name { font-family:'Syne',sans-serif; font-size:.95rem; font-weight:700; color:var(--chalk); }
+.testi-role { font-size:.78rem; color:var(--rust-l); margin-top:.1rem; }
+
+.testi-stars { display:flex; gap:.2rem; margin-bottom:.5rem; }
+.testi-stars svg { color:var(--sand); }
+
+/* ═══════════════════════════════════════
+   CTA FINAL — BOLD TYPOGRAPHIC
+═══════════════════════════════════════ */
+#contato {
+  padding:7rem 3rem;
+  background:var(--ink);
+  position:relative;
+  overflow:hidden;
+}
+
+.cta-deco {
+  position:absolute; right:-4rem; top:50%;
+  transform:translateY(-50%);
+  font-family:'Syne',sans-serif;
+  font-size:18rem; font-weight:800; line-height:1;
+  color:rgba(200,68,15,.04);
+  user-select:none; pointer-events:none;
+  letter-spacing:-.05em;
+}
+
+.cta-inner { position:relative; z-index:1; max-width:760px; }
+
+.cta-h2 {
+  font-family:'Syne',sans-serif;
+  font-size:clamp(2.5rem,6vw,5.5rem);
+  font-weight:800; line-height:1.02; letter-spacing:-.04em;
+  color:var(--chalk);
+  margin-bottom:1.5rem;
+}
+
+.cta-h2 span {
+  display:block;
+  -webkit-text-stroke:1.5px var(--rust-l);
+  color:transparent;
+}
+
+.cta-sub {
+  font-size:1rem; font-weight:300;
+  color:rgba(240,237,232,.5);
+  max-width:480px; line-height:1.8;
+  margin-bottom:2.8rem;
+}
+
+.cta-buttons { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+
+.btn-wa {
+  display:inline-flex; align-items:center; gap:.65rem;
+  background:#25D366;
+  color:#fff;
+  font-family:'DM Sans',sans-serif;
+  font-size:.95rem; font-weight:700; letter-spacing:.03em;
+  padding:.95rem 2rem; border-radius:var(--r);
+  transition:background .2s, transform .22s, box-shadow .22s;
+  box-shadow:0 4px 24px rgba(37,211,102,.3);
+}
+.btn-wa:hover { background:#1fbd5b; transform:translateY(-3px); box-shadow:0 10px 34px rgba(37,211,102,.5); }
+
+.cta-label {
+  font-size:.8rem; font-weight:500;
+  color:rgba(240,237,232,.35);
+  letter-spacing:.05em;
+}
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+footer {
+  background:var(--ink2);
+  border-top:1px solid var(--mist-b);
+  padding:3rem 3rem 2rem;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:3rem;
+  padding-bottom:2.5rem;
+  border-bottom:1px solid var(--mist-b);
+  margin-bottom:2rem;
+}
+
+.footer-brand img { height:44px; object-fit:contain; margin-bottom:1rem; }
+.footer-brand p { font-size:.85rem; font-weight:300; color:rgba(240,237,232,.4); line-height:1.75; max-width:280px; }
+
+.footer-col h4 {
+  font-family:'Syne',sans-serif;
+  font-size:.72rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+  color:rgba(240,237,232,.35); margin-bottom:1rem;
+}
+
+.footer-col ul { list-style:none; display:flex; flex-direction:column; gap:.7rem; }
+.footer-col a { font-size:.85rem; color:rgba(240,237,232,.5); transition:color .2s; }
+.footer-col a:hover { color:var(--chalk); }
+
+.footer-bottom {
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; gap:.5rem;
+}
+
+.footer-bottom p { font-size:.75rem; color:rgba(240,237,232,.25); }
+.footer-bottom a  { color:rgba(240,237,232,.35); transition:color .2s; }
+.footer-bottom a:hover { color:var(--chalk); }
+
+/* ═══════════════════════════════════════
+   FLOATING WA
+═══════════════════════════════════════ */
+#wa {
+  position:fixed; bottom:1.8rem; right:1.8rem; z-index:500;
+  width:58px; height:58px; border-radius:50%;
+  background:#25D366;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 6px 28px rgba(37,211,102,.55);
+  transition:transform .25s, box-shadow .25s;
+}
+#wa:hover { transform:scale(1.1); box-shadow:0 10px 38px rgba(37,211,102,.7); }
+.wa-ring { position:absolute; inset:-8px; border-radius:50%; border:2px solid rgba(37,211,102,.5); animation:waRing 2.2s infinite; }
+@keyframes waRing { 0%{transform:scale(1);opacity:.7;} 100%{transform:scale(1.65);opacity:0;} }
+
+/* ═══════════════════════════════════════
+   LIGHTBOX
+═══════════════════════════════════════ */
+#lb {
+  display:none; position:fixed; inset:0; z-index:600;
+  background:rgba(0,0,0,.94);
+  align-items:center; justify-content:center;
+  padding:1.5rem;
+}
+#lb.open { display:flex; }
+#lb img { max-width:92vw; max-height:88vh; border-radius:10px; object-fit:contain; }
+.lb-x { position:fixed; top:1rem; right:1rem; width:42px; height:42px; border-radius:50%; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.07); color:#fff; font-size:1.2rem; display:flex; align-items:center; justify-content:center; transition:background .2s; }
+.lb-x:hover { background:rgba(200,68,15,.3); }
+.lb-prev,.lb-next { position:fixed; top:50%; transform:translateY(-50%); width:46px; height:46px; border-radius:50%; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.05); color:#fff; font-size:1rem; display:flex; align-items:center; justify-content:center; transition:background .2s; }
+.lb-prev:hover,.lb-next:hover { background:rgba(200,68,15,.25); }
+.lb-prev { left:1rem; } .lb-next { right:1rem; }
+
+/* ═══════════════════════════════════════
+   REVEAL ANIMATIONS
+═══════════════════════════════════════ */
+.reveal { opacity:0; transform:translateY(30px); transition:opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-left { opacity:0; transform:translateX(-30px); transition:opacity .7s ease, transform .7s ease; }
+.reveal-left.visible { opacity:1; transform:translateX(0); }
+.d1{transition-delay:.08s} .d2{transition-delay:.16s} .d3{transition-delay:.24s} .d4{transition-delay:.32s}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media(max-width:1100px) {
+  #hero { grid-template-columns:1fr; }
+  .hero-left { padding:9rem 2.5rem 4rem; }
+  .hero-right { height:60vw; }
+  .hero-img-chip { bottom:1.5rem; left:1.5rem; }
+  .sobre-grid { grid-template-columns:1fr 1fr; }
+  .bento-card.span2 { grid-column:span 1; }
+  .bento-card.tall  { grid-row:span 1; }
+  .process-grid { grid-template-columns:repeat(2,1fr); }
+  .port-grid { grid-auto-rows:60px; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+  .nav-links { display:none; }
+  .nav-ham { display:flex; }
+}
+
+@media(max-width:768px) {
+  #nav { padding:1rem 1.5rem; }
+  #nav.solid { padding:.8rem 1.5rem; }
+  .hero-left { padding:8rem 1.5rem 3.5rem; }
+  #sobre, #portfolio, #processo, #depoimento, #contato { padding:5rem 1.5rem; }
+  .sec-header { padding:0 1.5rem; flex-direction:column; align-items:flex-start; gap:1rem; }
+  .svc-track { padding:0 1.5rem 1.5rem; }
+  .svc-card { flex:0 0 300px; }
+  .sobre-grid { grid-template-columns:1fr; }
+  .process-grid { grid-template-columns:1fr; }
+  .step::before { display:none; }
+  .port-item:nth-child(1)  { grid-column:1/8;  grid-row:1/4; }
+  .port-item:nth-child(2)  { grid-column:8/13; grid-row:1/3; }
+  .port-item:nth-child(3)  { grid-column:8/13; grid-row:3/5; }
+  .port-item:nth-child(4)  { grid-column:1/8;  grid-row:4/7; }
+  .port-item:nth-child(5)  { grid-column:1/7;  grid-row:7/10; }
+  .port-item:nth-child(6)  { grid-column:7/13; grid-row:5/8; }
+  .port-item:nth-child(7)  { grid-column:7/13; grid-row:8/11; }
+  .port-item:nth-child(8)  { grid-column:1/7;  grid-row:10/13; }
+  .port-item:nth-child(9)  { grid-column:7/13; grid-row:11/14; }
+  .port-item:nth-child(10) { grid-column:1/13; grid-row:13/15; }
+  .port-item:nth-child(11) { grid-column:1/7;  grid-row:15/18; }
+  .port-item:nth-child(12) { grid-column:7/13; grid-row:14/17; }
+  .port-item:nth-child(13) { grid-column:1/13; grid-row:18/20; }
+  .footer-grid { grid-template-columns:1fr; gap:2rem; }
+  .footer-bottom { flex-direction:column; text-align:center; }
+  .cta-h2 { font-size:2.8rem; }
+  .cta-deco { display:none; }
+}
+
+@media(max-width:480px) {
+  .hero-h1 { font-size:2.4rem; }
+  .hero-badges { flex-wrap:wrap; gap:1.2rem; }
+  .svc-card { flex:0 0 270px; }
+  .port-grid { grid-auto-rows:50px; }
+}
   </style>
 </head>
 <body>
 
-<!-- ══ URGENCY BAR ══ -->
-<div id="urgency-bar" role="alert">
-  ⚡ Atendemos empresas, condomínios e residências em toda a região — <strong>Orçamento sem compromisso em até 24h!</strong>
+<!-- ══ DRAWER ══ -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+  <button class="close-btn" id="drawer-close" aria-label="Fechar menu">×</button>
+  <a href="#sobre"     onclick="closeDrawer()">Sobre</a>
+  <a href="#servicos"  onclick="closeDrawer()">Serviços</a>
+  <a href="#portfolio" onclick="closeDrawer()">Portfólio</a>
+  <a href="#processo"  onclick="closeDrawer()">Processo</a>
+  <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="color:#25D366" onclick="closeDrawer()">Orçamento</a>
 </div>
 
-<!-- ══ NAVBAR ══ -->
-<nav id="navbar" aria-label="Menu principal">
-  <a href="#inicio" class="nav-logo" aria-label="JW Reformas & Construções">
-    <img src="https://jwreformas.com.br/wp-content/uploads/2025/06/LOGO.png"
-         alt="JW Reformas & Construções"
-         onerror="this.style.display='none'"/>
+<!-- ══ NAV ══ -->
+<nav id="nav" aria-label="Menu principal">
+  <a href="#" class="nav-logo" aria-label="JW Reformas & Construções">
+    <img src="image/LOGO-1-300x209.png" alt="JW Reformas & Construções"/>
   </a>
 
   <ul class="nav-links" role="list">
+    <li><a href="#sobre">Sobre</a></li>
     <li><a href="#servicos">Serviços</a></li>
-    <li><a href="#diferenciais">Diferenciais</a></li>
-    <li><a href="#galeria">Portfólio</a></li>
-    <li><a href="#depoimento">Depoimento</a></li>
+    <li><a href="#portfolio">Portfólio</a></li>
+    <li><a href="#processo">Processo</a></li>
     <li>
-      <a class="nav-cta"
-         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
-         target="_blank" rel="noopener"
-         id="nav-cta-btn">
+      <a class="nav-btn"
+         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
+         target="_blank" rel="noopener" id="nav-cta">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-        Fale Conosco
+        Solicitar Orçamento
       </a>
     </li>
   </ul>
 
-  <button class="nav-hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+  <button class="nav-ham" id="ham-btn" aria-label="Abrir menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<!-- Mobile menu -->
-<div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Menu mobile">
-  <a href="#servicos"     onclick="closeMobile()">Serviços</a>
-  <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
-  <a href="#galeria"      onclick="closeMobile()">Portfólio</a>
-  <a href="#depoimento"   onclick="closeMobile()">Depoimento</a>
-  <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
-     target="_blank" rel="noopener" style="color:var(--green)">📲 Solicitar Orçamento</a>
-</div>
-
 <!-- ══ HERO ══ -->
-<section id="inicio" aria-labelledby="hero-h1">
-  <div class="hero-bg" role="img" aria-label="Equipe JW Reformas trabalhando em fachada predial"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content container">
+<section id="inicio" aria-labelledby="hero-heading">
 
-    <div class="hero-badge">Especialistas em Obras Corporativas e Condominiais</div>
+  <div class="hero-left">
+    <div class="hero-tag">JW Reformas & Construções · Porto Alegre/RS</div>
 
-    <h1 id="hero-h1">
-      Reforma e Manutenção Predial<br/>com <em>Segurança e Prazo Garantido.</em>
+    <h1 class="hero-h1" id="hero-heading">
+      Obras de<br/>Alto Padrão
+      <span class="accent">em Altura.</span>
     </h1>
 
-    <h2>
-      Soluções completas em pintura de fachada, restauração e reformas estruturais
-      para a sua empresa ou residência. Sem dor de cabeça, com equipe altamente qualificada.
-    </h2>
+    <p class="hero-desc">
+      Restauração de fachadas, manutenção predial e obras corporativas
+      realizadas com segurança, técnica e acabamento impecável.
+    </p>
 
-    <div class="hero-cta-group">
+    <div class="hero-actions">
       <a id="hero-cta"
-         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
-         class="btn-wa btn-orange"
-         style="font-size:1.05rem; padding:1.05rem 2.2rem;"
+         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
+         class="btn-main"
          target="_blank" rel="noopener"
          aria-label="Solicitar orçamento pelo WhatsApp">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
-        Solicitar Orçamento Comercial
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Solicitar Orçamento
       </a>
 
-      <div class="trust-badges" role="list">
-        <span class="trust-item" role="listitem">
-          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Atendimento Rápido
-        </span>
-        <span class="trust-item" role="listitem">
-          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Equipe Certificada NR-35
-        </span>
-        <span class="trust-item" role="listitem">
-          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Segurança em Altura
-        </span>
+      <a href="#portfolio" class="btn-ghost">
+        Ver nosso portfólio
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-badges" role="list">
+      <div class="badge-item" role="listitem">
+        <div class="badge-num">10+</div>
+        <div class="badge-txt">Anos de mercado</div>
+      </div>
+      <div class="badge-item" role="listitem">
+        <div class="badge-num">200+</div>
+        <div class="badge-txt">Obras entregues</div>
+      </div>
+      <div class="badge-item" role="listitem">
+        <div class="badge-num">NR‑35</div>
+        <div class="badge-txt">Certificação em altura</div>
       </div>
     </div>
   </div>
 
-  <div class="hero-scroll" aria-hidden="true">
-    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    Explorar
+  <div class="hero-right">
+    <img class="hero-img-main"
+         src="image/WhatsApp-Image-2025-06-12-at-00.51.59-1-1536x746.jpeg"
+         alt="Equipe JW Reformas em trabalho de restauração de fachada"/>
+    <div class="hero-line" aria-hidden="true"></div>
+    <div class="hero-img-chip">
+      <img src="image/IMG-20250716-WA0039-461x1024.jpg" alt="Detalhe de obra em altura"/>
+    </div>
+    <div class="hero-vert" aria-hidden="true">Segurança · Qualidade · Prazo</div>
   </div>
+
 </section>
 
-<!-- ══ STATS ══ -->
-<div class="stats-wrap" role="region" aria-label="Números da empresa">
-  <div class="stats-grid">
-    <div class="reveal">
-      <div class="stat-num">10+</div>
-      <div class="stat-lbl">Anos de Mercado</div>
-    </div>
-    <div class="reveal d1">
-      <div class="stat-num">200+</div>
-      <div class="stat-lbl">Obras Entregues</div>
-    </div>
-    <div class="reveal d2">
-      <div class="stat-num">100%</div>
-      <div class="stat-lbl">Prazo Cumprido</div>
-    </div>
-    <div class="reveal d3">
-      <div class="stat-num">NR-35</div>
-      <div class="stat-lbl">Cert. em Altura</div>
-    </div>
+<!-- ══ MARQUEE ══ -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Pintura de Fachada</span><span class="marquee-sep">✦</span>
+    <span>Restauração Predial</span><span class="marquee-sep">✦</span>
+    <span>Manutenção Condominial</span><span class="marquee-sep">✦</span>
+    <span>Obras Corporativas</span><span class="marquee-sep">✦</span>
+    <span>Trabalho em Altura</span><span class="marquee-sep">✦</span>
+    <span>Impermeabilização</span><span class="marquee-sep">✦</span>
+    <span>Tratamento de Trincas</span><span class="marquee-sep">✦</span>
+    <span>Alto Padrão de Acabamento</span><span class="marquee-sep">✦</span>
+    <!-- duplicate for seamless loop -->
+    <span>Pintura de Fachada</span><span class="marquee-sep">✦</span>
+    <span>Restauração Predial</span><span class="marquee-sep">✦</span>
+    <span>Manutenção Condominial</span><span class="marquee-sep">✦</span>
+    <span>Obras Corporativas</span><span class="marquee-sep">✦</span>
+    <span>Trabalho em Altura</span><span class="marquee-sep">✦</span>
+    <span>Impermeabilização</span><span class="marquee-sep">✦</span>
+    <span>Tratamento de Trincas</span><span class="marquee-sep">✦</span>
+    <span>Alto Padrão de Acabamento</span><span class="marquee-sep">✦</span>
   </div>
 </div>
 
+<!-- ══ SOBRE / BENTO ══ -->
+<section id="sobre" aria-labelledby="sobre-title">
+  <div style="max-width:1400px;margin:0 auto;padding:7rem 3rem">
+    <div class="sobre-grid">
+
+      <!-- Big text card -->
+      <div class="bento-card span2 reveal" style="background:var(--ink3)">
+        <div class="bento-label">Sobre a empresa</div>
+        <h2 class="bento-title" id="sobre-title">Especialistas em<br/>reformas que<br/>transformam.
+        </h2>
+        <p class="bento-body" style="max-width:520px">
+          Há mais de 10 anos atuamos em fachadas, manutenções prediais e obras corporativas,
+          entregando sempre segurança, técnica certificada e um acabamento que valoriza o
+          patrimônio de cada cliente.
+        </p>
+        <span class="pill">Porto Alegre/RS e Região</span>
+        <div class="bento-nr" aria-hidden="true">JW</div>
+      </div>
+
+      <!-- Image card -->
+      <div class="bento-img-card bento-card reveal d1">
+        <img src="image/IMG-20250612-WA0043.jpg" alt="Obra de manutenção predial em andamento"/>
+      </div>
+
+      <!-- Stat 1 -->
+      <div class="bento-card reveal" style="display:flex;flex-direction:column;justify-content:center">
+        <div class="bento-label">Projetos entregues</div>
+        <div class="bento-stat">200+</div>
+        <div class="bento-stat-lbl">Obras concluídas</div>
+        <div class="bento-nr" aria-hidden="true">200</div>
+      </div>
+
+      <!-- Image card 2 -->
+      <div class="bento-img-card bento-card reveal d1">
+        <img src="image/WhatsApp-Image-2025-06-12-at-01.08.55.jpeg" alt="Equipe JW Reformas em fachada"/>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="bento-card reveal d2" style="display:flex;flex-direction:column;justify-content:center">
+        <div class="bento-label">Norma de segurança</div>
+        <div class="bento-stat">NR-35</div>
+        <div class="bento-stat-lbl">Trabalho em altura certificado</div>
+        <div class="bento-nr" aria-hidden="true">NR</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- ══ SERVICES ══ -->
-<section class="s-alt" id="servicos" aria-labelledby="svc-title">
-  <div class="container">
+<section id="servicos" aria-labelledby="svc-title">
+  <div class="sec-header">
+    <div>
+      <div class="sec-eyebrow">O que oferecemos</div>
+      <h2 class="sec-title" id="svc-title">Nossos Serviços</h2>
+    </div>
+    <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
+       class="sec-link" target="_blank" rel="noopener" id="svc-link-cta">
+      Solicitar orçamento
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+
+  <div class="svc-track" role="list">
+
+    <article class="svc-card reveal" role="listitem" aria-label="Pintura e Restauração de Fachadas">
+      <div class="svc-img">
+        <img src="image/WhatsApp-Image-2025-06-12-at-01.10.01.jpeg" alt="Pintura e Restauração de Fachadas" loading="lazy"/>
+        <div class="svc-img-overlay"></div>
+        <span class="svc-num">01</span>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Pintura e Restauração de Fachadas</h3>
+        <p>Avaliação técnica, tratamento de trincas e impermeabilização. Valorizamos o patrimônio garantindo segurança estrutural e estética duradoura.</p>
+        <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Interesse%20em%20Pintura%20e%20Restaura%C3%A7%C3%A3o%20de%20Fachada." class="svc-cta" target="_blank" rel="noopener">
+          Saber mais
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="svc-card reveal d1" role="listitem" aria-label="Manutenção Predial e Condominial">
+      <div class="svc-img">
+        <img src="image/WhatsApp-Image-2025-06-12-at-01.09.12-768x1024.jpeg" alt="Manutenção Predial e Condominial" loading="lazy"/>
+        <div class="svc-img-overlay"></div>
+        <span class="svc-num">02</span>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h3>Manutenção Predial e Condominial</h3>
+        <p>Conservação preventiva e corretiva completa. Evite custos emergenciais com planejamento técnico focado em durabilidade e economia a longo prazo.</p>
+        <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Interesse%20em%20Manuten%C3%A7%C3%A3o%20Predial." class="svc-cta" target="_blank" rel="noopener">
+          Saber mais
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="svc-card reveal d2" role="listitem" aria-label="Reformas e Obras Corporativas">
+      <div class="svc-img">
+        <img src="image/IMG-20250716-WA0041.jpg" alt="Reformas e Obras Corporativas" loading="lazy"/>
+        <div class="svc-img-overlay"></div>
+        <span class="svc-num">03</span>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="3 9 12 2 21 9 21 20 3 20"/><rect x="9" y="12" width="6" height="8"/></svg>
+        </div>
+        <h3>Reformas e Obras Corporativas</h3>
+        <p>Da adequação de layout à pintura final. Execução limpa e rápida sem interromper as operações da sua empresa ou condomínio.</p>
+        <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Interesse%20em%20Reformas%20Corporativas." class="svc-cta" target="_blank" rel="noopener">
+          Saber mais
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <article class="svc-card reveal d3" role="listitem" aria-label="Impermeabilização e Tratamento">
+      <div class="svc-img">
+        <img src="image/IMG-20250612-WA0019.jpg" alt="Impermeabilização e Tratamento Estrutural" loading="lazy"/>
+        <div class="svc-img-overlay"></div>
+        <span class="svc-num">04</span>
+      </div>
+      <div class="svc-body">
+        <div class="svc-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        </div>
+        <h3>Impermeabilização e Tratamento</h3>
+        <p>Proteção contra infiltrações com materiais de alta performance. Diagnóstico preciso e aplicação com garantia de estanqueidade.</p>
+        <a href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Interesse%20em%20Impermeabiliza%C3%A7%C3%A3o." class="svc-cta" target="_blank" rel="noopener">
+          Saber mais
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ══ PORTFOLIO ══ -->
+<section id="portfolio" aria-labelledby="port-title">
+  <div style="max-width:1400px;margin:0 auto;padding:7rem 3rem">
+    <div class="port-header reveal">
+      <div class="sec-eyebrow">Nossos trabalhos</div>
+      <h2 class="sec-title" id="port-title">Portfólio de Obras</h2>
+    </div>
+
+    <div class="port-grid">
+
+      <div class="port-item reveal" onclick="openLb(0)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(0)" aria-label="Ampliar imagem 1 do portfólio">
+        <img src="image/WhatsApp-Image-2025-07-16-at-15.03.34.jpeg" alt="Obra de restauração 1" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d1" onclick="openLb(1)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(1)" aria-label="Ampliar imagem 2">
+        <img src="image/IMG-20250716-WA0035-1-300x300.jpg" alt="Obra 2" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d2" onclick="openLb(2)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(2)" aria-label="Ampliar imagem 3">
+        <img src="image/IMG-20250716-WA0040-768x749.jpg" alt="Obra 3" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal" onclick="openLb(3)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(3)" aria-label="Ampliar imagem 4">
+        <img src="image/IMG-20250612-WA0023.jpg" alt="Obra 4" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d1" onclick="openLb(4)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(4)" aria-label="Ampliar imagem 5">
+        <img src="image/IMG-20250716-WA0039-461x1024.jpg" alt="Obra 5" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d2" onclick="openLb(5)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(5)" aria-label="Ampliar imagem 6">
+        <img src="image/IMG-20250612-WA0055.jpg" alt="Obra 6" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal" onclick="openLb(6)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(6)" aria-label="Ampliar imagem 7">
+        <img src="image/IMG-20250716-WA0037.jpg" alt="Obra 7" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d1" onclick="openLb(7)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(7)" aria-label="Ampliar imagem 8">
+        <img src="image/IMG-20250612-WA0101-461x1024.jpg" alt="Obra 8" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d2" onclick="openLb(8)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(8)" aria-label="Ampliar imagem 9">
+        <img src="image/WhatsApp-Image-2025-06-12-at-01.17.50-edited-1024x1536.jpeg" alt="Obra 9" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal" onclick="openLb(9)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(9)" aria-label="Ampliar imagem 10">
+        <img src="image/IMG-20250103-WA0490-150x150.jpg" alt="Obra 10" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d1" onclick="openLb(10)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(10)" aria-label="Ampliar imagem 11">
+        <img src="image/IMG-20250612-WA0043.jpg" alt="Obra 11" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d2" onclick="openLb(11)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(11)" aria-label="Ampliar imagem 12">
+        <img src="image/WhatsApp-Image-2025-06-12-at-01.08.57-1149x1536 (1).jpeg" alt="Obra 12" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+      <div class="port-item reveal d3" onclick="openLb(12)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(12)" aria-label="Ampliar imagem 13">
+        <img src="image/IMG-20250716-WA0041.jpg" alt="Obra 13" loading="lazy"/>
+        <div class="port-overlay" aria-hidden="true"><div class="port-overlay-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="processo" aria-labelledby="proc-title">
+  <div style="max-width:1400px;margin:0 auto;padding:7rem 3rem;background:var(--ink2)">
     <div class="reveal">
-      <div class="sec-label">O que fazemos</div>
-      <h2 class="sec-title" id="svc-title">Nossos Serviços Especializados</h2>
-      <div class="sec-divider"></div>
-      <p class="sec-sub">Do planejamento técnico à entrega final. Cada obra é tratada com rigor, segurança e foco no resultado.</p>
+      <div class="sec-eyebrow">Como trabalhamos</div>
+      <h2 class="sec-title" id="proc-title">Processo Simples,<br/>Resultado Impecável</h2>
     </div>
 
-    <div class="svc-grid">
+    <div class="process-grid">
 
-      <article class="svc-card reveal" aria-label="Pintura e Restauração de Fachadas">
-        <div class="svc-img-wrap">
-          <img src="https://jwreformas.com.br/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-00.51.59-1024x498.jpeg"
-               alt="Restauração de fachada predial" loading="lazy"/>
-          <div class="svc-img-overlay"></div>
+      <div class="step reveal" data-step="01">
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.72A16 16 0 0 0 16 16.29l.72-.88a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         </div>
-        <div class="svc-body">
-          <div class="svc-tag">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-            Fachadas
-          </div>
-          <div class="svc-line"></div>
-          <h3>Pintura e Restauração de Fachadas</h3>
-          <p>Avaliação técnica, tratamento de trincas e impermeabilização. Valorizamos o patrimônio da sua empresa garantindo a segurança estrutural da edificação.</p>
+        <h3>Contato e Diagnóstico</h3>
+        <p>Você entra em contato pelo WhatsApp. Agendamos uma visita técnica gratuita para avaliar a real condição da edificação.</p>
+      </div>
+
+      <div class="step reveal d1" data-step="02">
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         </div>
-      </article>
+        <h3>Proposta Técnica</h3>
+        <p>Elaboramos um orçamento detalhado com escopo, materiais, cronograma e garantias. Transparência total antes de começar.</p>
+      </div>
 
-      <article class="svc-card reveal d1" aria-label="Manutenção Predial e Condominial">
-        <div class="svc-img-wrap">
-          <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.08.57-766x1024.jpeg"
-               alt="Manutenção predial e condominial" loading="lazy"/>
-          <div class="svc-img-overlay"></div>
+      <div class="step reveal d2" data-step="03">
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
         </div>
-        <div class="svc-body">
-          <div class="svc-tag">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-            Manutenção
-          </div>
-          <div class="svc-line"></div>
-          <h3>Manutenção Predial e Condominial</h3>
-          <p>Conservação completa da sua edificação. Evite manutenções corretivas caras com nosso planejamento preventivo focado em durabilidade e economia.</p>
+        <h3>Execução com Qualidade</h3>
+        <p>Equipe certificada NR-35 entra em ação com materiais premium, respeitando o cronograma acordado e a rotina do local.</p>
+      </div>
+
+      <div class="step reveal d3" data-step="04">
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
-      </article>
-
-      <article class="svc-card reveal d2" aria-label="Reformas e Obras Corporativas">
-        <div class="svc-img-wrap">
-          <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0003-498x1024.jpg"
-               alt="Reformas corporativas e residenciais" loading="lazy"/>
-          <div class="svc-img-overlay"></div>
-        </div>
-        <div class="svc-body">
-          <div class="svc-tag">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-            Obras
-          </div>
-          <div class="svc-line"></div>
-          <h3>Reformas e Obras Corporativas/Residenciais</h3>
-          <p>Da adequação de layout à pintura final. Execução limpa, rápida e de alto padrão, sem interromper a rotina do seu negócio ou condomínio.</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="mid-cta reveal">
-      <a id="svc-cta"
-         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
-         class="btn-wa"
-         style="margin:0 auto;"
-         target="_blank" rel="noopener"
-         aria-label="Quero meu orçamento grátis pelo WhatsApp">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
-        Quero meu Orçamento Grátis
-      </a>
-      <small>Sem compromisso · Resposta em até 1h</small>
-    </div>
-  </div>
-</section>
-
-<!-- ══ DIFERENCIAIS ══ -->
-<section id="diferenciais" aria-labelledby="why-title">
-  <div class="container">
-    <div class="why-grid">
-      <div class="why-img reveal">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.08.57-766x1024.jpeg"
-             alt="Profissional JW Reformas em trabalho seguro em altura"
-             loading="lazy"/>
-      </div>
-      <div>
-        <div class="reveal">
-          <div class="sec-label">Por que nos escolher</div>
-          <h2 class="sec-title" id="why-title">Diferenciais que garantem o sucesso da sua obra</h2>
-          <div class="sec-divider"></div>
-          <p class="sec-sub" style="margin-bottom:2rem">Quebramos as principais objeções de quem contrata uma empresa de reformas e construções.</p>
-        </div>
-
-        <ul class="why-list">
-          <li class="why-item reveal">
-            <div class="why-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <div class="why-text">
-              <h4>Segurança e Conformidade Total (NR-35 / NR-18)</h4>
-              <p>Especialistas em trabalho em altura com certificação vigente e total conformidade com as normas regulamentadoras.</p>
-            </div>
-          </li>
-          <li class="why-item reveal d1">
-            <div class="why-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            </div>
-            <div class="why-text">
-              <h4>Cumprimento Rigoroso de Cronogramas</h4>
-              <p>Planejamos cada etapa e entregamos no prazo combinado, sem surpresas para o seu negócio ou condomínio.</p>
-            </div>
-          </li>
-          <li class="why-item reveal d2">
-            <div class="why-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
-            </div>
-            <div class="why-text">
-              <h4>Materiais de Primeira Linha e Acabamento Impecável</h4>
-              <p>Trabalhamos apenas com insumos de marcas premium, garantindo durabilidade e beleza ao longo do tempo.</p>
-            </div>
-          </li>
-          <li class="why-item reveal d3">
-            <div class="why-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72A16 16 0 0 0 16 16.29l.72-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div class="why-text">
-              <h4>Atendimento Técnico Direto e Transparente</h4>
-              <p>Você fala diretamente com o responsável técnico. Sem intermediários, mais agilidade e clareza em cada etapa.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ GALLERY ══ -->
-<section class="s-alt2" id="galeria" aria-labelledby="gal-title">
-  <div class="container">
-    <div class="center reveal">
-      <div class="sec-label">Nosso Portfólio</div>
-      <h2 class="sec-title" id="gal-title">Galeria de Obras</h2>
-      <div class="sec-divider"></div>
-      <p class="sec-sub">Cada projeto é a prova do nosso compromisso com qualidade, segurança e excelência.</p>
-    </div>
-
-    <div class="gal-masonry reveal" role="list" aria-label="Galeria de obras realizadas">
-
-      <div class="gal-item" role="listitem" onclick="openLb(0)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(0)" aria-label="Obra 1 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-16-at-15.03.34-1024x1024.jpeg" alt="Obra de restauração 1" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(1)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(1)" aria-label="Obra 2 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0035-1-1024x1024.jpg" alt="Obra de manutenção 2" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(2)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(2)" aria-label="Obra 3 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0040-1024x998.jpg" alt="Obra de reforma 3" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(3)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(3)" aria-label="Obra 4 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0034-1024x1024.jpg" alt="Obra de pintura 4" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(4)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(4)" aria-label="Obra 5 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0023-766x1024.jpg" alt="Obra de fachada 5" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(5)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(5)" aria-label="Obra 6 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0036-461x1024.jpg" alt="Obra em altura 6" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(6)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(6)" aria-label="Obra 7 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0102-461x1024.jpg" alt="Obra de restauração 7" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(7)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(7)" aria-label="Obra 8 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0101-461x1024.jpg" alt="Reforma estrutural 8" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(8)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(8)" aria-label="Obra 9 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0055-1024x576.jpg" alt="Pintura de fachada 9" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(9)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(9)" aria-label="Obra 10 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0107-461x1024.jpg" alt="Obra em andamento 10" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(10)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(10)" aria-label="Obra 11 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0039-461x1024.jpg" alt="Trabalho em altura 11" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(11)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(11)" aria-label="Obra 12 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-766x1024.jpeg" alt="Fachada restaurada 12" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(12)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(12)" aria-label="Obra 13 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0038-576x1024.jpg" alt="Pintura predial 13" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(13)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(13)" aria-label="Obra 14 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0019-576x1024.jpg" alt="Obra condominial 14" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(14)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(14)" aria-label="Obra 15 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0041-542x1024.jpg" alt="Reforma de fachada 15" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(15)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(15)" aria-label="Obra 16 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0037-461x1024.jpg" alt="Estrutura predial 16" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
-      </div>
-
-      <div class="gal-item" role="listitem" onclick="openLb(16)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(16)" aria-label="Obra 17 — clique para ampliar">
-        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-edited-683x1024.jpeg" alt="Acabamento de fachada 17" loading="lazy"/>
-        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+        <h3>Entrega e Garantia</h3>
+        <p>Inspeção final com cliente presente. Entregamos documentação da obra e garantia dos serviços executados.</p>
       </div>
 
     </div>
@@ -1127,175 +1224,177 @@
 </section>
 
 <!-- ══ TESTIMONIAL ══ -->
-<section class="s-alt" id="depoimento" aria-labelledby="testi-title">
-  <div class="container center">
-    <div class="reveal">
-      <div class="sec-label">Prova Social</div>
-      <h2 class="sec-title" id="testi-title">O que dizem nossos clientes</h2>
-      <div class="sec-divider"></div>
-    </div>
-
-    <div class="testi-card reveal" role="region" aria-label="Depoimento de Marcos Silva">
-      <div class="testi-stars" aria-label="5 estrelas">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-      </div>
-
-      <p class="testi-text">
-        "A JW Reformas &amp; Construções transformou minha fachada com profissionalismo e total segurança. Entregaram dentro do prazo, com acabamento impecável e sem transtornos."
-      </p>
-
-      <div class="testi-author">
-        <img class="testi-avatar"
-             src="https://jwreformas.com.br/wp-content/uploads/2026/01/e8f1aa24e6c7c74ff406f56e62047c6128853718.jpg"
-             alt="Foto de Marcos Silva" loading="lazy"/>
-        <div class="testi-info">
-          <div class="testi-name">Marcos Silva</div>
-          <div class="testi-role">Engenheiro Civil</div>
+<section id="depoimento" aria-labelledby="testi-title">
+  <div class="testi-bg" aria-hidden="true"></div>
+  <div class="testi-content reveal">
+    <span class="quote-mark" aria-hidden="true">"</span>
+    <h2 id="testi-title" style="position:absolute;left:-9999px">Depoimento de cliente</h2>
+    <p class="testi-text">
+      A JW Reformas &amp; Construções transformou nossa fachada com profissionalismo
+      e total segurança. Entregaram no prazo, com acabamento impecável e sem
+      transtornos para os moradores do condomínio.
+    </p>
+    <div class="testi-author">
+      <img class="testi-avatar"
+           src="image/image-1-150x150.jpg"
+           alt="Marcos Silva — Engenheiro Civil"
+           loading="lazy"
+           onerror="this.src='image/LOGO-1-150x150.png'"/>
+      <div>
+        <div class="testi-stars" aria-label="5 estrelas">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
         </div>
+        <div class="testi-name">Marcos Silva</div>
+        <div class="testi-role">Engenheiro Civil · Síndico</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ══ CTA FINAL ══ -->
-<section id="cta-final" aria-labelledby="cta-title">
-  <div class="container">
-    <h2 id="cta-title" class="reveal">
-      O seu prédio ou empresa precisa de<br/><em>manutenção imediata?</em>
+<section id="contato" aria-labelledby="cta-title">
+  <div class="cta-deco" aria-hidden="true">JW</div>
+  <div class="cta-inner reveal">
+    <h2 class="cta-h2" id="cta-title">
+      Pronto para
+      <span>transformar sua obra?</span>
     </h2>
-    <p class="reveal d1">
-      Não deixe infiltrações e desgastes desvalorizarem seu patrimônio.<br/>
+    <p class="cta-sub">
+      Não deixe infiltrações e desgastes desvalorizarem seu patrimônio.
       Fale agora com nossa equipe técnica e receba um orçamento gratuito.
     </p>
-    <div style="display:flex;justify-content:center;" class="reveal d2">
-      <a id="cta-final-btn"
+    <div class="cta-buttons">
+      <a id="cta-wa-btn"
          href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
-         class="btn-wa btn-wa-lg"
-         style="font-size:1.1rem; padding:1.15rem 2.5rem;"
+         class="btn-wa"
          target="_blank" rel="noopener"
-         aria-label="Falar com JW Reformas no WhatsApp agora">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+         aria-label="Falar com JW Reformas no WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
         Falar no WhatsApp Agora
       </a>
+      <span class="cta-label">Resposta em até 1h · Sem compromisso</span>
     </div>
   </div>
 </section>
 
 <!-- ══ FOOTER ══ -->
 <footer>
-  <img src="https://jwreformas.com.br/wp-content/uploads/2025/06/LOGO.png"
-       alt="JW Reformas & Construções"
-       onerror="this.style.display='none'"/>
-  <p>
-    <strong style="color:rgba(245,245,240,.5)">JW Reformas &amp; Construções</strong><br/>
-    CNPJ: a confirmar &nbsp;·&nbsp; Porto Alegre/RS e Região · <a href="tel:+5551985383120">(51) 98538-3120</a><br/>
-    &copy; <span id="yr"></span> Todos os direitos reservados &nbsp;·&nbsp;
-    <a href="#" onclick="return false;">Política de Privacidade</a>
-  </p>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="image/LOGO-1-300x209.png" alt="JW Reformas & Construções"/>
+      <p>Especialistas em pintura de fachada, manutenção predial e obras corporativas. Qualidade, segurança e prazo garantido em Porto Alegre/RS.</p>
+    </div>
+    <nav class="footer-col" aria-label="Links do site">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#processo">Processo</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Contato">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="tel:+5551985383120">(51) 98538-3120</a></li>
+        <li><a href="https://wa.me/5551985383120" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="#" onclick="return false;">Porto Alegre/RS</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="yr"></span> JW Reformas & Construções. Todos os direitos reservados.</p>
+    <p><a href="#" onclick="return false;">Política de Privacidade</a></p>
+  </div>
 </footer>
 
-<!-- ══ FLOATING WA ══ -->
-<a id="wa-float"
-   href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+<!-- ══ WA FLOAT ══ -->
+<a id="wa"
+   href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento."
    target="_blank" rel="noopener"
    aria-label="Falar com JW Reformas pelo WhatsApp">
   <div class="wa-ring" aria-hidden="true"></div>
-  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
 </a>
 
 <!-- ══ LIGHTBOX ══ -->
-<div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar imagem" onclick="if(event.target===this)closeLb()">
-  <button class="lb-close" onclick="closeLb()" aria-label="Fechar">&times;</button>
-  <button class="lb-nav" id="lb-prev" onclick="navLb(-1)" aria-label="Imagem anterior">&#8592;</button>
-  <img id="lb-img" src="" alt="Imagem ampliada da galeria"/>
-  <button class="lb-nav" id="lb-next" onclick="navLb(1)" aria-label="Próxima imagem">&#8594;</button>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Visualizar imagem" onclick="if(event.target===this)closeLb()">
+  <button class="lb-x" onclick="closeLb()" aria-label="Fechar">&times;</button>
+  <button class="lb-prev" onclick="navLb(-1)" aria-label="Anterior">&#8592;</button>
+  <img id="lb-img" src="" alt="Imagem ampliada do portfólio"/>
+  <button class="lb-next" onclick="navLb(1)" aria-label="Próxima">&#8594;</button>
 </div>
 
 <script>
-  /* ── Year ── */
-  document.getElementById('yr').textContent = new Date().getFullYear();
+/* Year */
+document.getElementById('yr').textContent = new Date().getFullYear();
 
-  /* ── Navbar ── */
-  const nav = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 40);
-  }, { passive: true });
+/* Nav solid on scroll */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('solid', window.scrollY > 50), { passive:true });
 
-  /* ── Mobile Menu ── */
-  const ham  = document.getElementById('hamburger');
-  const mmenu = document.getElementById('mobile-menu');
+/* Mobile drawer */
+const drawer = document.getElementById('drawer');
+document.getElementById('ham-btn').addEventListener('click', () => {
+  drawer.classList.add('open');
+  document.getElementById('ham-btn').setAttribute('aria-expanded','true');
+  document.body.style.overflow = 'hidden';
+});
+document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+function closeDrawer() {
+  drawer.classList.remove('open');
+  document.getElementById('ham-btn').setAttribute('aria-expanded','false');
+  document.body.style.overflow = '';
+}
 
-  ham.addEventListener('click', () => {
-    const open = mmenu.classList.toggle('open');
-    ham.setAttribute('aria-expanded', open);
-  });
+/* Lightbox */
+const lbSrcs = [
+  'image/WhatsApp-Image-2025-07-16-at-15.03.34.jpeg',
+  'image/IMG-20250716-WA0035-1-300x300.jpg',
+  'image/IMG-20250716-WA0040-768x749.jpg',
+  'image/IMG-20250612-WA0023.jpg',
+  'image/IMG-20250716-WA0039-461x1024.jpg',
+  'image/IMG-20250612-WA0055.jpg',
+  'image/IMG-20250716-WA0037.jpg',
+  'image/IMG-20250612-WA0101-461x1024.jpg',
+  'image/WhatsApp-Image-2025-06-12-at-01.17.50-edited-1024x1536.jpeg',
+  'image/IMG-20250103-WA0490-150x150.jpg',
+  'image/IMG-20250612-WA0043.jpg',
+  'image/WhatsApp-Image-2025-06-12-at-01.08.57-1149x1536 (1).jpeg',
+  'image/IMG-20250716-WA0041.jpg',
+];
 
-  function closeMobile() { mmenu.classList.remove('open'); ham.setAttribute('aria-expanded', false); }
+let cur = 0;
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lb-img');
+lbImg.style.transition = 'opacity .18s';
 
-  /* ── Lightbox ── */
-  const lbSrcs = [
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-16-at-15.03.34-1024x1024.jpeg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0035-1-1024x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0040-1024x998.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0034-1024x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0023-766x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0036-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0102-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0101-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0055-1024x576.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0107-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0039-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-766x1024.jpeg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0038-576x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0019-576x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0041-542x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0037-461x1024.jpg',
-    'https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-edited-683x1024.jpeg',
-  ];
+function openLb(i) { cur = i; lbImg.src = lbSrcs[cur]; lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb()  { lb.classList.remove('open'); document.body.style.overflow = ''; }
+function navLb(d)   {
+  cur = (cur + d + lbSrcs.length) % lbSrcs.length;
+  lbImg.style.opacity = '0';
+  setTimeout(() => { lbImg.src = lbSrcs[cur]; lbImg.style.opacity = '1'; }, 180);
+}
 
-  let curIdx = 0;
-  const lb    = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lb-img');
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape')     closeLb();
+  if (e.key === 'ArrowRight') navLb(1);
+  if (e.key === 'ArrowLeft')  navLb(-1);
+});
 
-  lbImg.style.transition = 'opacity .18s';
-
-  function openLb(i) {
-    curIdx = i;
-    lbImg.src = lbSrcs[curIdx];
-    lb.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeLb() {
-    lb.classList.remove('open');
-    document.body.style.overflow = '';
-  }
-
-  function navLb(dir) {
-    curIdx = (curIdx + dir + lbSrcs.length) % lbSrcs.length;
-    lbImg.style.opacity = '0';
-    setTimeout(() => { lbImg.src = lbSrcs[curIdx]; lbImg.style.opacity = '1'; }, 180);
-  }
-
-  document.addEventListener('keydown', e => {
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape')     closeLb();
-    if (e.key === 'ArrowRight') navLb(1);
-    if (e.key === 'ArrowLeft')  navLb(-1);
-  });
-
-  /* ── Scroll Reveal ── */
-  const revEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(el => {
-      if (el.isIntersecting) { el.target.classList.add('visible'); io.unobserve(el.target); }
-    });
-  }, { threshold: 0.1 });
-  revEls.forEach(el => io.observe(el));
+/* Scroll reveal */
+const revEls = document.querySelectorAll('.reveal, .reveal-left');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revEls.forEach(el => io.observe(el));
 </script>
 </body>
 </html>
