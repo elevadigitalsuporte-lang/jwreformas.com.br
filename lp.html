@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JW Reformas & Construções | Reforma e Manutenção Predial em Porto Alegre</title>
+  <meta name="description" content="Especialistas em pintura de fachada, manutenção predial e reformas corporativas. Equipe certificada, segurança em altura e prazo garantido. Solicite seu orçamento!"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <!-- Google Ads conversion tracking placeholder -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXX"></script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ── RESET & BASE ── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy:    #0f2547;
+      --navy-d:  #081730;
+      --gray:    #374151;
+      --gray-l:  #6b7280;
+      --gray-bg: #f8f9fb;
+      --border:  #e5e7eb;
+      --white:   #ffffff;
+      --green:   #16a34a;
+      --green-h: #15803d;
+      --orange:  #ea580c;
+      --orange-h:#c2410c;
+      --radius:  10px;
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--gray);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a   { text-decoration: none; }
+
+    /* ── HEADER STICKY ── */
+    #site-header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 12px rgba(0,0,0,.07);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo-wrap img {
+      height: 46px;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .logo-text span { color: var(--orange); }
+
+    .btn-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 0.6rem 1.1rem;
+      border-radius: var(--radius);
+      white-space: nowrap;
+      transition: background .2s, transform .2s;
+    }
+
+    .btn-header:hover { background: var(--navy-d); transform: translateY(-1px); }
+
+    /* ── BUTTONS ── */
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: #25D366;
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      padding: 1rem 2rem;
+      border-radius: var(--radius);
+      transition: background .2s, transform .2s, box-shadow .2s;
+      box-shadow: 0 4px 18px rgba(37,211,102,.3);
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn-wa:hover {
+      background: #1fbd5b;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(37,211,102,.4);
+    }
+
+    .btn-wa-lg {
+      font-size: 1.1rem;
+      padding: 1.15rem 2.4rem;
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      box-shadow: 0 4px 18px rgba(234,88,12,.25);
+    }
+
+    .btn-orange:hover { background: var(--orange-h); box-shadow: 0 8px 28px rgba(234,88,12,.35); }
+
+    /* ── SECTION UTILS ── */
+    .section { padding: 4.5rem 1.25rem; }
+    .section-alt { background: var(--gray-bg); }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    .sec-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      background: rgba(234,88,12,.09);
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+      margin-bottom: 0.9rem;
+    }
+
+    .sec-title {
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+
+    .sec-sub {
+      font-size: 1rem;
+      color: var(--gray-l);
+      max-width: 640px;
+      line-height: 1.7;
+    }
+
+    .text-center { text-align: center; }
+    .text-center .sec-sub { margin: 0 auto; }
+
+    /* ── HERO ── */
+    #hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 5rem 1.25rem 3.5rem;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://jwreformas.com.br/wp-content/uploads/2026/01/380ebdfbbab432731c2ec5445fdd2dbb5cc9540a.jpg');
+      background-size: cover;
+      background-position: center 30%;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(8,23,48,.88) 0%,
+        rgba(8,23,48,.72) 55%,
+        rgba(8,23,48,.55) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.22);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      animation: blink 1.8s infinite;
+    }
+
+    @keyframes blink {
+      0%,100% { opacity:1; }
+      50%      { opacity:.3; }
+    }
+
+    #hero h1 {
+      font-size: clamp(2rem, 5.5vw, 3.2rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.2rem;
+    }
+
+    #hero h1 em {
+      font-style: normal;
+      color: #fbbf24;
+    }
+
+    #hero h2 {
+      font-size: clamp(0.95rem, 2vw, 1.15rem);
+      font-weight: 400;
+      color: rgba(255,255,255,.82);
+      line-height: 1.7;
+      max-width: 580px;
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      align-items: flex-start;
+    }
+
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.2rem;
+      margin-top: 0.4rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: rgba(255,255,255,.8);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .trust-item svg { color: #4ade80; flex-shrink: 0; }
+
+    /* ── URGENCY BAR ── */
+    .urgency-bar {
+      background: var(--orange);
+      color: #fff;
+      text-align: center;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .urgency-bar strong { text-decoration: underline; }
+
+    /* ── STATS STRIP ── */
+    .stats-strip {
+      background: var(--navy);
+      padding: 2rem 1.25rem;
+    }
+
+    .stats-grid {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #fbbf24;
+      line-height: 1;
+    }
+
+    .stat-lbl {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,.65);
+      font-weight: 500;
+      margin-top: 0.3rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .svc-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: box-shadow .3s, transform .3s;
+    }
+
+    .svc-card:hover {
+      box-shadow: 0 12px 40px rgba(0,0,0,.1);
+      transform: translateY(-4px);
+    }
+
+    .svc-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .svc-body {
+      padding: 1.4rem;
+    }
+
+    .svc-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.6rem;
+    }
+
+    .svc-body h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 0.65rem;
+    }
+
+    .svc-body p {
+      font-size: 0.88rem;
+      color: var(--gray-l);
+      line-height: 1.7;
+    }
+
+    /* ── WHY US ── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      margin-top: 2rem;
+    }
+
+    .why-img-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 16px 50px rgba(0,0,0,.12);
+    }
+
+    .why-img-wrap img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+    }
+
+    .why-list { list-style: none; display: flex; flex-direction: column; gap: 1.1rem; }
+
+    .why-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .why-icon {
+      width: 40px; height: 40px;
+      min-width: 40px;
+      border-radius: 10px;
+      background: rgba(15,37,71,.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .why-icon svg { color: var(--navy); }
+
+    .why-item-text h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.2rem;
+    }
+
+    .why-item-text p {
+      font-size: 0.85rem;
+      color: var(--gray-l);
+      line-height: 1.6;
+    }
+
+    /* ── GALLERY ── */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto auto;
+      gap: 0.75rem;
+      margin-top: 2.5rem;
+    }
+
+    .gal-item {
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .gal-item:first-child {
+      grid-column: span 2;
+      grid-row: span 1;
+    }
+
+    .gal-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform .4s, filter .3s;
+    }
+
+    .gal-item:first-child img { height: 280px; }
+
+    .gal-item:hover img { transform: scale(1.05); filter: brightness(.8); }
+
+    .gal-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity .3s;
+      background: rgba(15,37,71,.3);
+    }
+
+    .gal-item:hover .gal-overlay { opacity: 1; }
+
+    .gal-zoom {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      background: rgba(255,255,255,.15);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    /* ── LIGHTBOX ── */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(0,0,0,.92);
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    #lightbox.open { display: flex; }
+
+    #lightbox img {
+      max-width: 92vw;
+      max-height: 88vh;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    .lb-close {
+      position: fixed;
+      top: 1rem; right: 1rem;
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.08);
+      color: #fff;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s;
+    }
+
+    .lb-close:hover { background: rgba(255,255,255,.2); }
+
+    /* ── TESTIMONIAL ── */
+    .testi-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.2rem;
+      max-width: 680px;
+      margin: 2.5rem auto 0;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      box-shadow: 0 8px 30px rgba(0,0,0,.07);
+    }
+
+    .testi-avatar {
+      width: 70px; height: 70px;
+      min-width: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--navy);
+    }
+
+    .testi-body { flex: 1; }
+
+    .testi-stars { display: flex; gap: 0.2rem; margin-bottom: 0.7rem; }
+    .testi-stars svg { color: #fbbf24; }
+
+    .testi-text {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--gray);
+      line-height: 1.65;
+      margin-bottom: 0.85rem;
+    }
+
+    .testi-name {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .testi-role {
+      font-size: 0.8rem;
+      color: var(--gray-l);
+      margin-top: 0.1rem;
+    }
+
+    /* ── CTA FINAL ── */
+    #cta-final {
+      background: linear-gradient(135deg, var(--navy-d) 0%, var(--navy) 100%);
+      padding: 5rem 1.25rem;
+      text-align: center;
+    }
+
+    #cta-final h2 {
+      font-size: clamp(1.7rem, 4.5vw, 2.5rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.9rem;
+    }
+
+    #cta-final h2 em {
+      font-style: normal;
+      color: #fbbf24;
+    }
+
+    #cta-final p {
+      font-size: 1rem;
+      color: rgba(255,255,255,.72);
+      max-width: 540px;
+      margin: 0 auto 2.2rem;
+      line-height: 1.7;
+    }
+
+    .cta-final-btn-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #060d1c;
+      padding: 2rem 1.25rem;
+      text-align: center;
+    }
+
+    .footer-logo img {
+      height: 38px;
+      margin: 0 auto 0.9rem;
+      opacity: .8;
+    }
+
+    footer p {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,.35);
+      line-height: 1.8;
+    }
+
+    footer a { color: rgba(255,255,255,.5); }
+    footer a:hover { color: rgba(255,255,255,.8); }
+
+    /* ── FLOATING WA ── */
+    #wa-float {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 300;
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 22px rgba(37,211,102,.5);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    #wa-float:hover { transform: scale(1.12); box-shadow: 0 10px 32px rgba(37,211,102,.6); }
+
+    .wa-pulse {
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      animation: ripple 2s infinite;
+      opacity: 0;
+    }
+
+    @keyframes ripple {
+      0%   { transform: scale(1);   opacity: .6; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    .delay-1 { transition-delay: .1s; }
+    .delay-2 { transition-delay: .2s; }
+    .delay-3 { transition-delay: .3s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .stats-grid        { grid-template-columns: repeat(2,1fr); }
+      .services-grid     { grid-template-columns: 1fr; }
+      .why-grid          { grid-template-columns: 1fr; }
+      .why-img-wrap      { display: none; }
+      .gallery-grid      { grid-template-columns: repeat(2,1fr); }
+      .gal-item:first-child { grid-column: span 2; }
+    }
+
+    @media (max-width: 600px) {
+      #hero              { min-height: 100svh; padding-top: 4rem; }
+      #hero h1           { font-size: 1.85rem; }
+      .stats-grid        { grid-template-columns: repeat(2,1fr); gap: .75rem; }
+      .gallery-grid      { grid-template-columns: 1fr; }
+      .gal-item:first-child { grid-column: span 1; }
+      .testi-card        { flex-direction: column; gap: 1rem; }
+      .btn-wa            { font-size: .9rem; padding: .9rem 1.4rem; }
+      .logo-text         { font-size: .95rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ URGENCY BAR ══ -->
+<div class="urgency-bar" role="alert">
+  ⚡ Atendemos empresas, condomínios e residências em toda a região. <strong>Orçamento sem compromisso em até 24h!</strong>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo-wrap" aria-label="JW Reformas & Construções">
+      <img src="https://jwreformas.com.br/wp-content/uploads/2025/06/LOGO.png"
+           alt="JW Reformas & Construções"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"/>
+      <span class="logo-text" style="display:none">JW <span>Reformas</span></span>
+    </a>
+    <a id="btn-header-cta"
+       href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+       class="btn-header"
+       target="_blank" rel="noopener"
+       aria-label="Falar com engenheiro pelo WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      Fale com um Engenheiro
+    </a>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section id="hero" aria-labelledby="hero-h1">
+  <div class="hero-bg" role="img" aria-label="Equipe JW Reformas em trabalho de fachada"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content container">
+    <div class="hero-badge">Especialistas em Obras Corporativas e Condominiais</div>
+
+    <h1 id="hero-h1">
+      Reforma e Manutenção Predial<br/>com <em>Segurança e Prazo Garantido.</em>
+    </h1>
+
+    <h2>
+      Soluções completas em pintura de fachada, restauração e reformas estruturais
+      para a sua empresa ou residência. Sem dor de cabeça, com equipe altamente qualificada.
+    </h2>
+
+    <div class="hero-cta-group">
+      <a id="hero-cta-main"
+         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+         class="btn-wa btn-wa-lg btn-orange"
+         target="_blank" rel="noopener"
+         aria-label="Solicitar orçamento comercial pelo WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Solicitar Orçamento Comercial
+      </a>
+
+      <div class="trust-badges" role="list">
+        <span class="trust-item" role="listitem">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Atendimento Rápido
+        </span>
+        <span class="trust-item" role="listitem">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Equipe Certificada
+        </span>
+        <span class="trust-item" role="listitem">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Segurança em Altura
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<div class="stats-strip" role="region" aria-label="Números da empresa">
+  <div class="stats-grid">
+    <div class="fade-in">
+      <div class="stat-num">10+</div>
+      <div class="stat-lbl">Anos de mercado</div>
+    </div>
+    <div class="fade-in delay-1">
+      <div class="stat-num">200+</div>
+      <div class="stat-lbl">Obras entregues</div>
+    </div>
+    <div class="fade-in delay-2">
+      <div class="stat-num">100%</div>
+      <div class="stat-lbl">Prazo cumprido</div>
+    </div>
+    <div class="fade-in delay-3">
+      <div class="stat-num">NR-35</div>
+      <div class="stat-lbl">Certificação altura</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<section class="section section-alt" id="servicos" aria-labelledby="svc-title">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="sec-label">O que fazemos</span>
+      <h2 class="sec-title" id="svc-title">Nossos Serviços Especializados</h2>
+      <p class="sec-sub">Do planejamento técnico à entrega final. Cada obra é tratada com rigor, segurança e foco no resultado do seu negócio.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <article class="svc-card fade-in" aria-label="Pintura e Restauração de Fachadas">
+        <img class="svc-img"
+             src="https://jwreformas.com.br/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-00.51.59-1024x498.jpeg"
+             alt="Restauração de fachada predial"
+             loading="lazy" width="400" height="200"/>
+        <div class="svc-body">
+          <span class="svc-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Fachadas
+          </span>
+          <h3>Pintura e Restauração de Fachadas</h3>
+          <p>Avaliação técnica, tratamento de trincas e impermeabilização. Valorizamos o patrimônio da sua empresa garantindo a segurança estrutural.</p>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="svc-card fade-in delay-1" aria-label="Manutenção Predial e Condominial">
+        <img class="svc-img"
+             src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.08.57-766x1024.jpeg"
+             alt="Manutenção predial e condominial"
+             loading="lazy" width="400" height="200"/>
+        <div class="svc-body">
+          <span class="svc-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Manutenção
+          </span>
+          <h3>Manutenção Predial e Condominial</h3>
+          <p>Conservação completa da sua edificação. Evite manutenções corretivas caras com nosso planejamento preventivo focado em durabilidade.</p>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="svc-card fade-in delay-2" aria-label="Reformas e Obras Corporativas">
+        <img class="svc-img"
+             src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0003-498x1024.jpg"
+             alt="Reformas corporativas e residenciais"
+             loading="lazy" width="400" height="200"/>
+        <div class="svc-body">
+          <span class="svc-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Obras
+          </span>
+          <h3>Reformas e Obras Corporativas/Residenciais</h3>
+          <p>Da adequação de layout à pintura final. Execução limpa, rápida e de alto padrão, sem interromper a rotina do seu negócio.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Mid-page CTA -->
+    <div style="text-align:center; margin-top: 2.5rem;" class="fade-in">
+      <a id="svc-cta"
+         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+         class="btn-wa"
+         target="_blank" rel="noopener"
+         style="margin: 0 auto;"
+         aria-label="Solicitar orçamento pelo WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Quero meu Orçamento Grátis
+      </a>
+      <p style="font-size:.78rem; color:var(--gray-l); margin-top:.6rem;">Sem compromisso · Resposta em até 1h</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section class="section" id="diferenciais" aria-labelledby="why-title">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="fade-in">
+          <span class="sec-label">Por que nos escolher</span>
+          <h2 class="sec-title" id="why-title">Diferenciais que garantem<br/>o sucesso da sua obra</h2>
+          <p class="sec-sub" style="margin-bottom:2rem">Quebramos as principais objeções de quem contrata uma empresa de reformas.</p>
+        </div>
+
+        <ul class="why-list">
+          <li class="why-item fade-in">
+            <div class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="why-item-text">
+              <h4>Segurança e Conformidade Total (NR-35 / NR-18)</h4>
+              <p>Especialistas em trabalho em altura com certificação vigente e total conformidade com as normas regulamentadoras.</p>
+            </div>
+          </li>
+          <li class="why-item fade-in delay-1">
+            <div class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="why-item-text">
+              <h4>Cumprimento Rigoroso de Cronogramas</h4>
+              <p>Planejamos cada etapa da obra e entregamos no prazo combinado, sem surpresas para o seu negócio.</p>
+            </div>
+          </li>
+          <li class="why-item fade-in delay-2">
+            <div class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            </div>
+            <div class="why-item-text">
+              <h4>Materiais de Primeira Linha</h4>
+              <p>Trabalhamos apenas com insumos de marcas premium, garantindo durabilidade e acabamento impecável.</p>
+            </div>
+          </li>
+          <li class="why-item fade-in delay-3">
+            <div class="why-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72A16 16 0 0 0 16 16.29l.72-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="why-item-text">
+              <h4>Atendimento Técnico Direto</h4>
+              <p>Você fala diretamente com o responsável técnico. Sem intermediários, mais agilidade e transparência.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="why-img-wrap fade-in delay-2">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.08.57-766x1024.jpeg"
+             alt="Profissional JW Reformas em trabalho seguro em altura"
+             loading="lazy" width="550" height="420"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY + TESTIMONIAL ══ -->
+<section class="section section-alt" id="resultados" aria-labelledby="gal-title">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="sec-label">Nossos Resultados</span>
+      <h2 class="sec-title" id="gal-title">Obras que Falam por Si</h2>
+      <p class="sec-sub">Cada projeto é a prova do nosso compromisso com qualidade e excelência.</p>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery-grid fade-in" role="list" aria-label="Galeria de obras realizadas">
+      <div class="gal-item" role="listitem" onclick="openLb(0)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(0)" aria-label="Ver obra 1 em tamanho maior">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-16-at-15.03.34-1024x1024.jpeg"
+             alt="Obra de restauração de fachada 1" loading="lazy" width="700" height="280"/>
+        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+      <div class="gal-item" role="listitem" onclick="openLb(1)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(1)" aria-label="Ver obra 2 em tamanho maior">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0035-1-1024x1024.jpg"
+             alt="Obra de manutenção predial 2" loading="lazy" width="340" height="220"/>
+        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+      <div class="gal-item" role="listitem" onclick="openLb(2)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(2)" aria-label="Ver obra 3 em tamanho maior">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0023-766x1024.jpg"
+             alt="Pintura de fachada concluída 3" loading="lazy" width="340" height="220"/>
+        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+      <div class="gal-item" role="listitem" onclick="openLb(3)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(3)" aria-label="Ver obra 4 em tamanho maior">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0055-1024x576.jpg"
+             alt="Obra de restauração concluída 4" loading="lazy" width="340" height="220"/>
+        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+      <div class="gal-item" role="listitem" onclick="openLb(4)" tabindex="0" onkeydown="if(event.key==='Enter')openLb(4)" aria-label="Ver obra 5 em tamanho maior">
+        <img src="https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-766x1024.jpeg"
+             alt="Pintura e manutenção de fachada 5" loading="lazy" width="340" height="220"/>
+        <div class="gal-overlay" aria-hidden="true"><div class="gal-zoom"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div></div>
+      </div>
+    </div>
+
+    <!-- Testimonial -->
+    <div class="testi-card fade-in" role="region" aria-label="Depoimento de cliente">
+      <img class="testi-avatar"
+           src="https://jwreformas.com.br/wp-content/uploads/2026/01/e8f1aa24e6c7c74ff406f56e62047c6128853718.jpg"
+           alt="Foto de Marcos Silva, Engenheiro Civil"
+           loading="lazy" width="70" height="70"/>
+      <div class="testi-body">
+        <div class="testi-stars" aria-label="5 estrelas">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="testi-text">
+          "A JW Reformas &amp; Construções transformou minha fachada com profissionalismo e total segurança. Entregaram dentro do prazo, com acabamento impecável."
+        </p>
+        <div class="testi-name">Marcos Silva</div>
+        <div class="testi-role">Engenheiro Civil</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA FINAL ══ -->
+<section id="cta-final" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">O seu prédio ou empresa precisa de<br/><em>manutenção imediata?</em></h2>
+    <p>Não deixe infiltrações e desgastes desvalorizarem seu patrimônio. Fale agora com nossa equipe técnica e receba um orçamento sem compromisso.</p>
+    <div class="cta-final-btn-wrap">
+      <a id="cta-final-btn"
+         href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+         class="btn-wa btn-wa-lg"
+         target="_blank" rel="noopener"
+         aria-label="Falar com a JW Reformas no WhatsApp agora">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Falar no WhatsApp Agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-logo">
+    <img src="https://jwreformas.com.br/wp-content/uploads/2025/06/LOGO.png"
+         alt="JW Reformas & Construções"
+         onerror="this.style.display='none'"/>
+  </div>
+  <p>
+    <strong style="color:rgba(255,255,255,.6)">JW Reformas &amp; Construções</strong><br/>
+    CNPJ: a confirmar &nbsp;·&nbsp; Porto Alegre/RS e Região<br/>
+    &copy; <span id="yr"></span> Todos os direitos reservados &nbsp;·&nbsp;
+    <a href="#" onclick="return false;">Política de Privacidade</a>
+  </p>
+</footer>
+
+<!-- ══ FLOATING WA ══ -->
+<a id="wa-float"
+   href="https://wa.me/5551985383120?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20minha%20empresa/resid%C3%AAncia."
+   target="_blank" rel="noopener"
+   aria-label="Falar com JW Reformas pelo WhatsApp">
+  <div class="wa-pulse" aria-hidden="true"></div>
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.476-5.031-1.37l-.361-.214-3.741.975.998-3.645-.235-.374a9.86 9.86 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.003 5.45-4.437 9.884-9.878 9.884zm5.427-7.405c-.298-.149-1.765-.868-2.038-.967-.273-.099-.472-.148-.671.15-.198.298-.768.967-.941 1.165-.173.198-.347.223-.645.074-.297-.149-1.255-.462-2.39-1.475-.883-.789-1.48-1.763-1.653-2.061-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.52-.075-.149-.671-1.612-.92-2.207-.242-.58-.487-.501-.671-.51-.173-.008-.372-.01-.571-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.016-1.04 2.479 0 1.463 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+</a>
+
+<!-- ══ LIGHTBOX ══ -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar imagem ampliada" onclick="if(event.target===this)closeLb()">
+  <button class="lb-close" onclick="closeLb()" aria-label="Fechar visualização">&times;</button>
+  <img id="lb-img" src="" alt="Imagem da galeria ampliada"/>
+</div>
+
+<script>
+  /* ── Year ── */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ── Lightbox ── */
+  const lbSrcs = [
+    'https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-16-at-15.03.34-1024x1024.jpeg',
+    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250716-WA0035-1-1024x1024.jpg',
+    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0023-766x1024.jpg',
+    'https://jwreformas.com.br/wp-content/uploads/2025/07/IMG-20250612-WA0055-1024x576.jpg',
+    'https://jwreformas.com.br/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-12-at-01.17.50-766x1024.jpeg',
+  ];
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+
+  function openLb(i) {
+    lbImg.src = lbSrcs[i];
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLb() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLb();
+  });
+
+  /* ── Scroll fade-in ── */
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(el => {
+      if (el.isIntersecting) { el.target.classList.add('visible'); io.unobserve(el.target); }
+    });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => io.observe(el));
+
+  /* ── Sticky header shadow on scroll ── */
+  window.addEventListener('scroll', () => {
+    document.getElementById('site-header').style.boxShadow =
+      window.scrollY > 10 ? '0 2px 20px rgba(0,0,0,.12)' : '0 1px 12px rgba(0,0,0,.07)';
+  }, { passive: true });
+</script>
+</body>
+</html>
