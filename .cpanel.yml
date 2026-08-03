@@ -1,5 +1,5 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/hg091871/public_html/
+    - export DEPLOYPATH=/home1/hg091871/public_html/
     - /bin/cp -R * $DEPLOYPATH
