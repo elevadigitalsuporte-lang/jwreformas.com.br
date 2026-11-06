@@ -2,4 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home1/hg091871/public_html/
-    - /bin/cp -R * $DEPLOYPATH
+    - /bin/cp index.html lp.html robots.txt sitemap.xml $DEPLOYPATH
+    - /bin/cp -R assets image restauracao-de-fachadas pintura-predial manutencao-predial impermeabilizacao obras-corporativas projetos politica-de-privacidade $DEPLOYPATH

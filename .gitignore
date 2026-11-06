@@ -1,1 +1,5 @@
 .vercel
+dist/
+__pycache__/
+contact-sheet.jpg
+qa/
