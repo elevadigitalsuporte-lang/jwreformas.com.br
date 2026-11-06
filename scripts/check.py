@@ -19,6 +19,8 @@ class Page(HTMLParser):
   if t=='script' and self.schema: self.ld.append(json.loads(self.data)); self.schema=False
 
 urls=[n.text for n in ET.parse(ROOT/'sitemap.xml').findall('.//{*}loc')]
+origin=json.loads((ROOT/'config/site.json').read_text(encoding='utf-8'))['public_origin'].rstrip('/')
+assert all(url.startswith(origin+'/') for url in urls), 'Sitemap must use configured public origin'
 assert len(urls)==9
 titles=set(); descriptions=set(); ctas=0
 for url in urls:

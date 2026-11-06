@@ -1,5 +1,7 @@
 # Hospedagem e homologação
 
+> Produção temporária autorizada em 06/11/2026: https://jwreformaspagina.vercel.app/. Deployment `dpl_JD5nw9MTfB8n1ZcBMjBCEX4xj7w1`, READY, no projeto existente `jwreformas_pagina`. Origem central em `config/site.json`; executar `python scripts/build.py` após alterá-la. Autenticação limitada a previews, produção pública. Nove páginas, 13 recursos, robots/sitemap e agentes navegador/Googlebot/AdsBot aprovados sem login; WhatsApp aberto no navegador sem envio de mensagem. GTM respondeu 200 e carregou uma vez após consentimento; recepção nas contas permanece pendente. Domínio comercial, DNS e cPanel não alterados. Deployment anterior preservado para rollback: `dpl_84TwZvzjUdodzXZF9CCAxmE46jzK`.
+
 > Atualização: consultar `PRODUCTION_PHASE04.md`. A verificação HTTP direta da Fase 04 encontrou redirecionamento comercial para `/cgi-sys/suspendedpage.cgi`; o alias Vercel antigo respondeu 200 público. As observações abaixo são o registro da fase anterior.
 
 Inspeção em 06/11/2026. Nenhum deploy de produção, push, merge ou mudança de DNS realizado.

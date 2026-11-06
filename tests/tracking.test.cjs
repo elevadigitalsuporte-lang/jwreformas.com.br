@@ -9,7 +9,7 @@ function setup(stored) {
  const menu=el(), nav=el(), accept=el({consent:'accept'}), reject=el({consent:'reject'}), settings=el(), banner=el();
  banner.querySelector=()=>reject;
  const context={window:{dataLayer:[]},location:{pathname:'/pintura-predial/',assign:u=>navigation.push(u),reload:()=>reloads++},Date,JSON,setTimeout:fn=>timers.push(fn),localStorage:{getItem:()=>stored?JSON.stringify({accepted:stored==='accept',time:Date.now()}):null,setItem(){}},document:{querySelector:s=>({'.menu-toggle':menu,'#navigation':nav,'#consent':banner}[s]||null),querySelectorAll:s=>s==='[data-consent]'?[accept,reject]:s==='[data-privacy-settings]'?[settings]:[],addEventListener:(k,fn)=>handlers[k]=fn,createElement:()=>({}),head:{appendChild:x=>scripts.push(x)}}};
- vm.runInNewContext(fs.readFileSync('assets/site.js','utf8'),context);
+ vm.runInNewContext(fs.readFileSync(process.env.JW_SITE_SCRIPT || 'assets/site.js','utf8'),context);
  const click=()=>{let prevented=false; const link=el({service:'pintura-predial',location:'hero'}); link.href='https://wa.me/5551985383120?text=private';handlers.click({button:0,target:{closest:()=>link},preventDefault(){prevented=true;}});return prevented;};
  return {context,scripts,accept,reject,settings,banner,click,timers,navigation,get reloads(){return reloads;}};
 }

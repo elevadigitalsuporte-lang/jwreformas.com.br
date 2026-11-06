@@ -1,6 +1,6 @@
 # JW Reformas — lançamento de Pesquisa
 
-Estado: código preparado; campanha NÃO criada nem ativada. Publicação do site, acesso às contas e validação do contêiner ainda necessários. Não direcionar anúncios à URL Vercel protegida.
+Estado: site publicado na Vercel; campanha NÃO criada nem ativada. Acesso às contas e validação do contêiner ainda necessários. Destino temporário autorizado: https://jwreformaspagina.vercel.app/. Usar somente após validar o release público.
 
 ## Campanha e destinos
 
@@ -9,13 +9,13 @@ Rede de Pesquisa; desabilitar inicialmente expansão para Display e parceiros pa
 
 | Grupo | URL final no domínio comercial | Correspondência de frase | Correspondência exata |
 |---|---|---|---|
-| Restauração | https://jwreformas.com.br/restauracao-de-fachadas/ | "restauração de fachadas porto alegre"; "reforma de fachada condomínio" | [restauração de fachadas porto alegre]; [reforma de fachada condomínio] |
-| Pintura | https://jwreformas.com.br/pintura-predial/ | "pintura predial porto alegre"; "empresa de pintura predial"; "pintura de fachada de prédio" | [pintura predial porto alegre]; [empresa de pintura predial] |
-| Manutenção | https://jwreformas.com.br/manutencao-predial/ | "manutenção predial porto alegre"; "empresa de manutenção predial" | [manutenção predial porto alegre]; [empresa de manutenção predial] |
-| Impermeabilização | https://jwreformas.com.br/impermeabilizacao/ | "impermeabilização predial porto alegre" | [impermeabilização predial porto alegre] |
-| Corporativo | https://jwreformas.com.br/obras-corporativas/ | "reformas corporativas porto alegre"; "reforma comercial porto alegre" | [reformas corporativas porto alegre]; [reforma comercial porto alegre] |
+| Restauração | https://jwreformaspagina.vercel.app/restauracao-de-fachadas/ | "restauração de fachadas porto alegre"; "reforma de fachada condomínio" | [restauração de fachadas porto alegre]; [reforma de fachada condomínio] |
+| Pintura | https://jwreformaspagina.vercel.app/pintura-predial/ | "pintura predial porto alegre"; "empresa de pintura predial"; "pintura de fachada de prédio" | [pintura predial porto alegre]; [empresa de pintura predial] |
+| Manutenção | https://jwreformaspagina.vercel.app/manutencao-predial/ | "manutenção predial porto alegre"; "empresa de manutenção predial" | [manutenção predial porto alegre]; [empresa de manutenção predial] |
+| Impermeabilização | https://jwreformaspagina.vercel.app/impermeabilizacao/ | "impermeabilização predial porto alegre" | [impermeabilização predial porto alegre] |
+| Corporativo | https://jwreformaspagina.vercel.app/obras-corporativas/ | "reformas corporativas porto alegre"; "reforma comercial porto alegre" | [reformas corporativas porto alegre]; [reforma comercial porto alegre] |
 
-Priorizar os três primeiros grupos. A landing alternativa é https://jwreformas.com.br/lp.html (validar URL final após eventual normalização da hospedagem). Não usar ampla antes de haver dados e negativas suficientes. As URLs só podem receber tráfego depois da publicação e verificação pública.
+Priorizar os três primeiros grupos. A landing alternativa é https://jwreformaspagina.vercel.app/lp.html (validar URL final após eventual normalização da hospedagem). Não usar ampla antes de haver dados e negativas suficientes. As URLs só podem receber tráfego depois da publicação e verificação pública.
 
 Negativas iniciais: emprego, vaga, salário, currículo, curso, apostila, tutorial, faça você mesmo, grátis, gratuito, download, tinta à venda, aluguel de andaime. Conferir termos de pesquisa e variantes regularmente; evitar negativar termos de manutenção que possam ter intenção comercial.
 
@@ -83,7 +83,7 @@ Criar inicialmente `Clique WhatsApp — site` como ação secundária, contagem 
 ## Checklist antes de ativar
 
 - [ ] Site homologado e publicado mediante autorização, com rollback disponível.
-- [ ] Origem real do domínio comercial confirmada no Cloudflare/cPanel.
+- [ ] Destino temporário Vercel público confirmado; domínio comercial fora desta campanha.
 - [ ] HTTPS público, sem login, sem bloqueio ao Google AdsBot, URLs e política acessíveis.
 - [ ] Destino comercial e cinco páginas de serviços retornando 200; normalização sem loops.
 - [ ] Dados empresariais, escopos e condições confirmados pelo responsável.
