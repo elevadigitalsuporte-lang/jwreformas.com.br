@@ -1,5 +1,7 @@
 # Hospedagem e homologação
 
+> Atualização: consultar `PRODUCTION_PHASE04.md`. A verificação HTTP direta da Fase 04 encontrou redirecionamento comercial para `/cgi-sys/suspendedpage.cgi`; o alias Vercel antigo respondeu 200 público. As observações abaixo são o registro da fase anterior.
+
 Inspeção em 06/11/2026. Nenhum deploy de produção, push, merge ou mudança de DNS realizado.
 
 - Git: origin aponta para `elevadigitalsuporte-lang/jwreformas.com.br`; fetch executado, HEAD e origin/main sem divergência no início. Branch `codex/premium-seo-ads`.
