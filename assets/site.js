@@ -70,24 +70,6 @@
     if (normalNavigation) { e.preventDefault(); setTimeout(navigate, 800); }
     window.dataLayer.push({event:'whatsapp_click',service:link.dataset.service,cta_location:link.dataset.location,page_path:location.pathname,eventCallback:navigate,eventTimeout:700});
   });
-  const deferredPhotos = document.querySelectorAll('[data-deferred-photo]');
-  function loadPhoto(placeholder) {
-    const template = placeholder.nextElementSibling;
-    placeholder.replaceWith(template.content.cloneNode(true));
-    template.remove();
-  }
-  if (deferredPhotos.length && 'IntersectionObserver' in window) {
-    const photoObserver = new IntersectionObserver(entries => {
-      entries.forEach(({ target, isIntersecting }) => {
-        if (!isIntersecting) return;
-        photoObserver.unobserve(target);
-        loadPhoto(target);
-      });
-    }, { rootMargin: '220px 0px' });
-    deferredPhotos.forEach(photo => photoObserver.observe(photo));
-  } else {
-    deferredPhotos.forEach(loadPhoto);
-  }
   const filters = document.querySelector('[data-project-filters]');
   if (filters) {
     const category = filters.querySelector('select');

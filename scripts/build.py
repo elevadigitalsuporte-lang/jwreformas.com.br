@@ -24,16 +24,13 @@ def photo_url(key): return '/image/optimized/'+key+'.jpg'
 
 THUMBNAIL_SIZES = ('(min-width: 1600px) 480px, (min-width: 1000px) 32vw, '
                    '(min-width: 600px) 48vw, 90vw')
-HOME_GALLERY_SIZES = ('(min-width: 1600px) 610px, (min-width: 761px) 40vw, '
-                     '(min-width: 600px) 48vw, 90vw')
-
-def thumbnail(key, deferred=False):
+def thumbnail(key):
  _, alt, width, height = PHOTOS[key]
  candidates = [f'/image/optimized/{key}-{w}.webp {w}w' for w in (360, 540, 720) if w < width]
  candidates.append(f'{photo_url(key)} {width}w')
  # Mixed encodings are safe in srcset: the supported WebP derivatives are smaller,
  # and the retained full-resolution JPEG also serves the lightbox.
- sizes = HOME_GALLERY_SIZES if deferred else THUMBNAIL_SIZES
+ sizes = THUMBNAIL_SIZES
  attrs = f'alt="{escape(alt, quote=True)}" width="{width}" height="{height}" loading="lazy" decoding="async"'
  srcset = ', '.join(candidates)
  # Retain the full-size image at high pixel density with a same-ratio WebP candidate
@@ -45,19 +42,8 @@ def thumbnail(key, deferred=False):
              f'<img src="{photo_url(key)}" {attrs}></picture>')
  else:
   picture = f'<img src="{photo_url(key)}" srcset="{srcset}" sizes="{sizes}" {attrs}>'
- if deferred:
-  return (f'<span class="deferred-photo" data-deferred-photo aria-hidden="true"></span>'
-          f'<template>{picture}</template><noscript>{picture}</noscript>')
  return picture
 
-def img(key, eager=False, cls=''):
- f,alt,w,h=PHOTOS[key]
- responsive = ''
- if key == 'pintura':
-  mobile, desktop = ('90vw', '42vw') if cls == 'painting-lcp' else ('100vw', '47vw')
-  responsive = (' srcset="/image/optimized/pintura-360.jpg 360w, /image/optimized/pintura-540.jpg 540w, '
-                f'/image/optimized/pintura.jpg 720w" sizes="(max-width: 760px) {mobile}, {desktop}"')
- return f'<img class="{cls}" src="{photo_url(key)}" alt="{alt}" width="{w}" height="{h}"{responsive} '+('fetchpriority="high" loading="eager"' if eager else 'loading="lazy"')+' decoding="async">'
 def whatsapp_url(service, location):
  if service == PRIMARY_SERVICE:
   message = 'Olá! Gostaria de solicitar um orçamento para pintura predial em Porto Alegre.'
@@ -72,14 +58,14 @@ def cta(service='geral', location='content', label='Solicitar avaliação técni
          f'href="{whatsapp_url(service, location)}">{label}</a>')
 
 def faq(items): return '<div class="faq">'+''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in items)+'</div>'
-def gallery(keys, filters=None, deferred=False):
+def gallery(keys, filters=None):
  categories = {key: slug for slug, (_, photos) in (filters or {}).items() for key in photos}
  figures = []
  for key in keys:
   category = f' data-project-category="{categories[key]}"' if filters else ''
   caption = escape(PHOTOS[key][1], quote=True)
   figures.append(f'<figure class="project"{category}><button type="button" data-photo="{photo_url(key)}" '
-                 f'data-caption="{caption}" aria-label="Ampliar: {caption}">{thumbnail(key, deferred)}</button>'
+                 f'data-caption="{caption}" aria-label="Ampliar: {caption}">{thumbnail(key)}</button>'
                  f'<figcaption>{caption}<small>Acervo de obras · JW Reformas &amp; Construções</small></figcaption></figure>')
  controls = ''
  if filters:
@@ -129,8 +115,21 @@ def process():
  return '<section class="section dark" id="processo"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Método de trabalho</p><h2>Clareza em cada<br>etapa da obra.</h2></div><p>Uma intervenção bem planejada começa antes da execução. Escopo, acessos e condições do imóvel orientam a proposta e a organização do trabalho.</p></div><div class="steps">'+''.join(f'<div class="step"><span class="number">0{i+1}</span><h3>{t}</h3><p>{d}</p></div>' for i,(t,d) in enumerate([('Conversa inicial','Compartilhe o tipo de imóvel, sua localização e o que precisa de atenção.'),('Avaliação do escopo','As condições da área e os serviços necessários orientam a proposta.'),('Planejamento','Alinhamento de etapas, acessos, proteções e interferências na rotina.'),('Execução e revisão','Realização dos serviços e conferência das condições previstas na contratação.')]))+'</div></div></section>'
 def final_cta(service='geral'):
  return '<section class="final-cta" id="contato"><div class="wrap"><div><h2>Converse com a JW sobre seu imóvel.</h2><p>Conte o que o seu condomínio ou empresa precisa. Atendimento em Porto Alegre/RS.</p></div>'+cta(service,'final')+'</div></section>'
-def hero(title,subtitle,key='hero',service='geral',eyebrow='Conservação com propósito · Porto Alegre/RS'):
- return f'<section class="hero"><div class="hero-copy"><p class="eyebrow">{eyebrow}</p><h1>{title}</h1><p>{subtitle}</p>{cta(service,"hero")}</div><div class="hero-image">{img(key,True)}<span class="image-note">Acervo JW</span></div></section><!-- consent -->'
+def facade_graphic():
+ return """<div class="facade-art" aria-hidden="true">
+  <span class="facade-grid"></span>
+  <span class="facade-plane facade-plane-back"></span>
+  <span class="facade-plane facade-plane-front"></span>
+  <span class="facade-swatch"></span>
+ </div>"""
+
+def hero(title, subtitle, service='geral', eyebrow='Porto Alegre, RS'):
+ return f"""<section class="hero service-hero">
+ <div class="hero-copy"><p class="eyebrow">{eyebrow}</p><h1>{title}</h1>
+  <p>{subtitle}</p>{cta(service, 'hero')}</div>
+ {facade_graphic()}
+ </section><!-- consent -->"""
+
 CONSENT = """<section class="consent" id="consent" aria-labelledby="consent-title" hidden>
  <div class="wrap consent-inner">
   <p><strong id="consent-title">Sua privacidade</strong><br>
@@ -163,25 +162,29 @@ def page(path,title,description,body,service='geral'):
 
 common_faq=[('Quais imóveis a JW atende?','Atendemos demandas de condomínios residenciais, edifícios comerciais e espaços corporativos em Porto Alegre/RS.'),('Como solicitar uma avaliação técnica?','Entre em contato pelo WhatsApp e informe o tipo de imóvel, o bairro e a intervenção desejada. Fotos podem ajudar no primeiro contato. Condições e eventuais custos da avaliação são alinhados diretamente.'),('Como são definidos prazo e valor?','A proposta depende do escopo, estado das superfícies, materiais, acesso e condições de execução. Prazo e valor devem ser alinhados antes da contratação.'),('Como a segurança é considerada?','A execução deve considerar acessos, proteção das áreas de circulação e os requisitos aplicáveis ao serviço. Documentação, responsabilidades técnicas e procedimentos devem ser conferidos conforme o escopo antes da contratação.')]
 home_title = 'Pintura predial em Porto Alegre'
-home_intro = 'Pintura de fachadas para condomínios e edifícios comerciais, com atenção ao preparo da superfície e ao acabamento.'
+home_intro = 'Do preparo da superfície à definição do acabamento, planeje a pintura do seu condomínio ou edifício comercial com a JW.'
 painting_link = f'/{PRIMARY_SERVICE}/'
 painting_cta = 'Pedir orçamento pelo WhatsApp'
 painting_faq = next(service['faq'] for service in SERVICES if service['slug'] == PRIMARY_SERVICE)
 home_faq = faq(painting_faq + [common_faq[0], common_faq[2]])
 home = f"""
 <section class="hero painting-hero">
- <div class="hero-copy">
-  <p class="eyebrow"><span class="locale-dot"></span> Porto Alegre, RS</p>
-  <h1>Pintura predial <span>em Porto Alegre</span></h1>
-  <p class="hero-intro">{home_intro}</p>
-  <div class="hero-actions">
-   {cta(PRIMARY_SERVICE, 'hero', painting_cta)}
-   <a class="text-link" href="{painting_link}">Conheça o serviço <span aria-hidden="true">↗</span></a>
+ <div class="wrap hero-layout">
+  <div class="hero-copy">
+   <p class="eyebrow"><span class="locale-dot"></span> Porto Alegre, RS</p>
+   <h1>Pintura predial <span>para fachadas.</span></h1>
+   <p class="hero-intro">{home_intro}</p>
+   <div class="hero-actions">
+    {cta(PRIMARY_SERVICE, 'hero', painting_cta)}
+    <a class="text-link" href="#contato">Montar mensagem de orçamento <span aria-hidden="true">↓</span></a>
+   </div>
   </div>
+  {facade_graphic()}
  </div>
- <figure class="hero-image">{img('pintura', eager=True, cls='painting-lcp')}
-  <figcaption class="image-note">Pintura de fachada <span>Acervo JW</span></figcaption>
- </figure>
+ <div class="wrap hero-foot">
+  <p>Fachadas de condomínios e edifícios comerciais</p>
+  <a class="text-link" href="{painting_link}">Conheça o serviço <span aria-hidden="true">↗</span></a>
+ </div>
 </section>
 <!-- consent -->
 <section class="section expertise" id="sobre">
@@ -196,26 +199,18 @@ home = f"""
   </dl>
  </div>
 </section>
-<section class="section home-projects dark">
- <div class="wrap">
-  <div class="section-head"><div><p class="eyebrow">Acervo JW</p><h2>Trabalhos fotografados</h2></div>
-   <a class="text-link" href="/projetos/">Ver galeria completa ↗</a></div>
-  {gallery(['fachada', 'pintura', 'detalhe'], deferred=True)}
- </div>
-</section>
 <section class="section service-index" id="servicos">
  <div class="wrap"><div class="section-head"><h2>Outros serviços</h2>
   <p>Intervenções para conservar fachadas, edifícios e espaços de trabalho.</p></div>
   {service_list(SERVICES[1:])}
  </div>
 </section>
-<section class="institution">
+<section class="institution" aria-labelledby="institution-title">
  <div class="wrap institution-grid">
-  {img('hero', cls='institution-photo')}
   <div><p class="eyebrow">JW Reformas &amp; Construções</p>
-   <h2>Cuidado com o edifício e com a rotina de quem o usa.</h2>
-   <p>Em Porto Alegre, atendemos condomínios e espaços comerciais. Antes de definir a intervenção, conversamos sobre as condições do imóvel, a circulação de pessoas e os acessos disponíveis.</p>
-   <a class="text-link" href="#processo">Como funciona o atendimento ↓</a></div>
+   <h2 id="institution-title">Cuidado com o edifício e com a rotina de quem o usa.</h2></div>
+  <div><p>Em Porto Alegre, atendemos condomínios e espaços comerciais. Antes de definir a intervenção, conversamos sobre as condições do imóvel, a circulação de pessoas e os acessos disponíveis.</p>
+   <a class="text-link" href="/projetos/">Consultar o acervo fotográfico ↗</a></div>
  </div>
 </section>
 <section class="section process-home" id="processo">
@@ -245,20 +240,33 @@ home = f"""
 page('/', home_title,
      'Pintura predial em Porto Alegre para fachadas de condomínios e edifícios comerciais. Conheça o serviço da JW e solicite orçamento pelo WhatsApp.',
      home, PRIMARY_SERVICE)
-landing=hero('Seu edifício merece uma intervenção bem planejada.','Restauração de fachadas, pintura e manutenção predial para condomínios e edifícios comerciais em Porto Alegre/RS. Apresente sua demanda e solicite uma avaliação.','fachada','restauracao-de-fachadas','JW Reformas · Fachadas e condomínios')
-landing+='<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Conservação e renovação</p><h2>Do preparo<br>ao acabamento.</h2></div><p>Escolha o serviço que melhor corresponde à sua necessidade. O escopo é definido conforme o estado do imóvel e as condições de execução.</p></div>'+service_list()+'</div></section>'+process()+'<section class="section"><div class="wrap"><p class="eyebrow">Acervo JW</p><h2>Registros de trabalhos reais.</h2>'+gallery(['fachada','pintura','detalhe'])+'</div></section><section class="section"><div class="wrap"><h2>Planeje com informação.</h2>'+faq(common_faq)+'</div></section>'+final_cta('restauracao-de-fachadas')
+landing=hero('Seu edifício merece uma intervenção bem planejada.','Restauração de fachadas, pintura e manutenção predial para condomínios e edifícios comerciais em Porto Alegre/RS. Apresente sua demanda e solicite uma avaliação.','restauracao-de-fachadas','Fachadas e condomínios · Porto Alegre, RS')
+landing+='<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Conservação e renovação</p><h2>Do preparo<br>ao acabamento.</h2></div><p>Escolha o serviço que melhor corresponde à sua necessidade. O escopo é definido conforme o estado do imóvel e as condições de execução.</p></div>'+service_list()+'</div></section>'+process()+'<section class="section"><div class="wrap"><p class="eyebrow">Acervo JW</p><h2>Registros de fachada e execução</h2><a class="text-link" href="/projetos/">Consultar o acervo fotográfico ↗</a>'+'</div></section><section class="section"><div class="wrap"><h2>Planeje com informação.</h2>'+faq(common_faq)+'</div></section>'+final_cta('restauracao-de-fachadas')
 page('/lp.html','Fachadas e pintura predial para condomínios em Porto Alegre','Conheça os serviços de restauração de fachadas, pintura e manutenção predial da JW em Porto Alegre. Solicite uma avaliação pelo WhatsApp.',landing,'restauracao-de-fachadas')
 for s in SERVICES:
- body='<div class="wrap breadcrumb"><a href="/">Início</a> / '+s['name']+'</div>'+hero(s['title']+'.',s['intro'],s['photo'],s['slug'],'Especialidades JW · Porto Alegre/RS')
+ body='<div class="wrap breadcrumb"><a href="/">Início</a> / '+s['name']+'</div>'+hero(s['title']+'.',s['intro'],s['slug'],'Especialidades JW · Porto Alegre/RS')
  body+='<section class="section"><div class="wrap service-content editorial-split"><div><p class="eyebrow">Escopo e planejamento</p><h2>O que considerar<br>na intervenção.</h2><p>'+s['detail']+'</p></div><div class="scope-panel"><h3>Da avaliação à execução</h3><ul>'+''.join('<li>'+x+'</li>' for x in s['scope'])+'</ul>'+cta(s['slug'],'scope','Conversar sobre este serviço')+'</div></div></section>'+process()
  body+='<section class="section"><div class="wrap"><p class="eyebrow">Atendimento local</p><h2>Seu imóvel em Porto Alegre.</h2><p>Informe o bairro, o tipo de edifício e as condições de acesso. O atendimento e a proposta são alinhados conforme a demanda apresentada.</p><h3>Dúvidas sobre '+s['name'].lower()+'</h3>'+faq(s['faq'])+'</div></section><section class="section"><div class="wrap"><p class="eyebrow">Outras especialidades</p><h2>Conheça nossos serviços.</h2>'+service_list()+'</div></section>'+final_cta(s['slug'])
  page('/'+s['slug']+'/',s['title'],s['short']+' Atendimento em Porto Alegre/RS. Solicite avaliação à JW pelo WhatsApp.',body,s['slug'])
 PORTFOLIO_FILTERS = {
- 'fachadas': ('Vistas de fachadas', ['hero', 'corporativo', 'residencial']),
- 'intervencoes': ('Intervenções em andamento', ['fachada', 'pintura', 'manutencao', 'detalhe', 'reparo']),
- 'detalhes': ('Detalhes de superfície', ['acabamento']),
+ 'fachadas': ('Vista de fachada', ['hero']),
+ 'intervencoes': ('Intervenção em andamento', ['pintura']),
+ 'detalhes': ('Detalhe da intervenção', ['detalhe']),
 }
-page('/projetos/','Projetos e registros de obras','Explore fotografias originais do acervo da JW Reformas: fachadas, pintura e intervenções em imóveis. Atendimento em Porto Alegre/RS.','<section class="section portfolio-page"><div class="wrap"><p class="eyebrow">Acervo JW</p><h1>Fachadas e intervenções</h1><p>Conheça registros de fachadas e intervenções do acervo original da JW. As imagens são apresentadas sem atribuição de endereços, clientes ou resultados não documentados. Selecione uma fotografia para ampliar.</p>'+gallery(['fachada','hero','pintura','manutencao','corporativo','detalhe','residencial','acabamento','reparo'], filters=PORTFOLIO_FILTERS)+'</div></section>'+final_cta())
+portfolio = """
+<section class="section portfolio-page">
+ <div class="wrap">
+  <div class="portfolio-intro"><p class="eyebrow">Acervo JW</p>
+   <h1>Fachadas e intervenções</h1>
+   <p>Três registros do acervo da JW mostram uma vista de fachada, acesso em altura e trabalho junto às janelas. Selecione uma foto para ampliar.</p>
+  </div>
+  """ + gallery(['hero', 'pintura', 'detalhe'], filters=PORTFOLIO_FILTERS) + """
+ </div>
+</section>
+"""
+page('/projetos/', 'Projetos e registros de obras',
+     'Explore fotografias originais do acervo da JW Reformas: fachadas, pintura e intervenções em imóveis. Atendimento em Porto Alegre/RS.',
+     portfolio + final_cta())
 privacy='''<article class="wrap"><div class="article"><p class="eyebrow">Transparência</p><h1>Política de privacidade.</h1><p>Atualizada em 6 de novembro de 2026.</p><p>Esta política descreve o tratamento de dados no site da JW Reformas &amp; Construções e no contato comercial iniciado pelo visitante.</p><h2>Contato e informações fornecidas</h2><p>O site não contém formulário de cadastro. Ao abrir o WhatsApp, você passa a utilizar um serviço externo, sujeito à política de privacidade da Meta/WhatsApp. Você escolhe se envia a mensagem e quais informações compartilha. Nome, contato, localização do imóvel e detalhes da demanda podem ser utilizados para responder ao pedido e preparar uma proposta.</p><h2>Medição e publicidade</h2><p>Somente após sua aceitação, o site carrega o Google Tag Manager (GTM-MM2R96B3), que permite configurar ferramentas de medição e publicidade. O clique no WhatsApp é registrado com o serviço, a posição do botão e o caminho da página. O código do site não envia telefone, nome, texto da mensagem ou parâmetros da URL nesses eventos.</p><p>A configuração de tags no contêiner determina quais serviços adicionais são utilizados. O código entregue não instala um identificador de Google Analytics ou conversão do Google Ads. Alterações no contêiner devem respeitar sua escolha de consentimento e esta política.</p><h2>Sua escolha</h2><p>Você pode aceitar ou recusar medição e publicidade. A recusa mantém o contato pelo WhatsApp disponível. A preferência fica armazenada neste navegador por até 180 dias. Você pode alterá-la pelo botão abaixo ou pelo rodapé. A retirada interrompe novos eventos emitidos pelo site; para eliminar cookies já criados, utilize as configurações do navegador.</p><button class="link-button" type="button" data-privacy-settings>Alterar preferências de privacidade</button><h2>Hospedagem e serviços externos</h2><p>A infraestrutura que hospeda o site pode processar informações técnicas, como endereço IP e registros de acesso, para entregar as páginas e manter sua segurança. Google e WhatsApp podem processar dados em outros países conforme suas políticas e mecanismos de proteção. Consulte as políticas de <a href="https://policies.google.com/privacy" rel="noreferrer">privacidade do Google</a> e do <a href="https://www.whatsapp.com/legal/privacy-policy" rel="noreferrer">WhatsApp</a>.</p><h2>Finalidades e conservação</h2><p>Informações de contato são usadas para responder a solicitações e realizar procedimentos relacionados à proposta ou contratação. Dados opcionais de medição e publicidade dependem de consentimento. Os dados devem ser mantidos pelo período necessário à finalidade e ao cumprimento das obrigações aplicáveis. Evite enviar documentos sensíveis no contato inicial.</p><h2>Seus direitos e canal de atendimento</h2><p>Para solicitar informações, acesso, correção, eliminação quando aplicável ou retirada de consentimento, entre em contato com a JW pelo telefone <a href="tel:+5551985383120">(51) 98538-3120</a> ou pelo WhatsApp. A solicitação será analisada considerando a identificação do titular e as obrigações aplicáveis.</p>'''+cta('geral','privacy','Falar com a JW')+'</div></article>'
 page('/politica-de-privacidade/','Política de privacidade','Saiba como a JW Reformas trata informações de contato e preferências de medição. Consulte o canal de privacidade.',privacy)
 paths=['/','/lp.html']+['/'+s['slug']+'/' for s in SERVICES]+['/projetos/','/politica-de-privacidade/']
