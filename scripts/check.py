@@ -34,6 +34,11 @@ for url in urls:
  assert page.ld[0]['telephone']=='+5551985383120'
  assert all(x not in text for x in ['AW-XXXX','CNPJ: a confirmar','prazo garantido','Equipe certificada','href="#"','wp-content'])
  for tag,a in page.tags:
+  for candidate in a.get('srcset', '').split(','):
+   if candidate.strip():
+    src = urlsplit(candidate.split()[0])
+    if not src.scheme and not src.netloc:
+     assert (ROOT/unquote(src.path).lstrip('/')).is_file(), (path, src.path)
   if tag=='img':
    assert 'alt' in a
    if a.get('src'): assert a.get('width') and a.get('height'),(path,'image dimensions')

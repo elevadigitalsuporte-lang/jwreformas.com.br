@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "pintura-predial",
+    "name": "Pintura predial",
+    "title": "Pintura de fachadas de edifícios em Porto Alegre",
+    "short": "Preparo cuidadoso e acabamento para fachadas de condomínios e edifícios comerciais.",
+    "intro": "A pintura de fachada de prédio exige mais do que a escolha da cor. As condições do revestimento, a exposição ao tempo e o preparo da base influenciam a especificação do trabalho.",
+    "photo": "pintura",
+    "scope": [
+      "Avaliação das condições da base e da pintura existente.",
+      "Planejamento de limpeza, preparo e correções previstas.",
+      "Definição de materiais e acabamentos conforme a superfície.",
+      "Organização da execução e das proteções necessárias."
+    ],
+    "detail": "Para escolher uma empresa de pintura predial, compare propostas com escopo claro: áreas incluídas, preparação, materiais, condições de acesso e etapas. A JW recebe solicitações de condomínios e gestores de imóveis em Porto Alegre.",
+    "faq": [
+      [
+        "Como é calculado o orçamento de pintura predial?",
+        "Área, estado da superfície, acessibilidade e materiais influenciam a proposta. Fotos ajudam no contato inicial, mas não substituem a avaliação das condições da obra."
+      ],
+      [
+        "É possível manter a cor atual do edifício?",
+        "A definição das cores deve considerar a preferência do condomínio, as condições da base e a compatibilidade dos materiais."
+      ]
+    ]
+  },
+  {
+    "slug": "restauracao-de-fachadas",
+    "name": "Restauração de fachadas",
+    "title": "Restauração de fachadas em Porto Alegre",
+    "short": "Conservação da envoltória, recuperação de superfícies e renovação da presença do edifício.",
+    "intro": "Uma fachada bem cuidada preserva a identidade do edifício. A restauração começa pela compreensão das condições da superfície, dos sinais de desgaste e das necessidades do condomínio.",
+    "photo": "fachada",
+    "scope": [
+      "Levantamento das condições aparentes de revestimentos e pintura.",
+      "Definição do preparo de superfícies e dos reparos previstos no escopo.",
+      "Planejamento de acessos, proteção das áreas de circulação e etapas de execução.",
+      "Acabamento compatível com as características da fachada."
+    ],
+    "detail": "Trincas, desprendimentos e deterioração de revestimentos pedem avaliação específica. A solução e os materiais devem ser definidos conforme o diagnóstico. Quando houver suspeita de problema estrutural, é necessária avaliação de profissional habilitado antes de definir a intervenção.",
+    "faq": [
+      [
+        "A restauração inclui pintura?",
+        "Pode incluir. A necessidade de reparos, preparo e pintura é definida na avaliação e deve constar na proposta."
+      ],
+      [
+        "É possível restaurar uma fachada com moradores no prédio?",
+        "O planejamento deve considerar circulação, acessos e comunicação com os ocupantes. As condições de cada edifício precisam ser avaliadas."
+      ]
+    ]
+  },
+  {
+    "slug": "manutencao-predial",
+    "name": "Manutenção predial",
+    "title": "Manutenção predial em Porto Alegre",
+    "short": "Intervenções planejadas para conservar áreas comuns e componentes do edifício.",
+    "intro": "A manutenção predial ajuda a organizar as demandas de conservação do condomínio. Observar sinais de desgaste e estabelecer prioridades permite definir intervenções com mais clareza.",
+    "photo": "manutencao",
+    "scope": [
+      "Levantamento das demandas de conservação apresentadas pelo condomínio.",
+      "Organização das intervenções conforme prioridade e condições de execução.",
+      "Reparos em superfícies e áreas comuns conforme o escopo contratado.",
+      "Alinhamento de acessos e interferências na rotina do edifício."
+    ],
+    "detail": "Manchas, desgaste de pintura e deterioração de acabamentos podem indicar necessidades distintas. A proposta deve identificar o que será tratado e quais avaliações complementares são necessárias, sem substituir laudos ou inspeções obrigatórias.",
+    "faq": [
+      [
+        "Vocês atendem condomínios residenciais?",
+        "Sim. O atendimento contempla demandas de manutenção e conservação de condomínios em Porto Alegre, conforme avaliação do escopo."
+      ],
+      [
+        "Manutenção preventiva e reparo são a mesma coisa?",
+        "A preventiva é planejada para conservar os componentes. O reparo responde a uma necessidade identificada. A melhor combinação depende das condições do imóvel."
+      ]
+    ]
+  },
+  {
+    "slug": "impermeabilizacao",
+    "name": "Impermeabilização",
+    "title": "Impermeabilização predial em Porto Alegre",
+    "short": "Avaliação de infiltrações e soluções compatíveis com as condições de cada superfície.",
+    "intro": "O tratamento de infiltrações começa pela identificação de sua origem. Cobrir a mancha sem compreender a entrada de água pode deixar a causa sem solução.",
+    "photo": "reparo",
+    "scope": [
+      "Análise dos sinais aparentes e histórico de infiltração informado.",
+      "Avaliação das condições do substrato e dos pontos de encontro.",
+      "Definição do sistema e do preparo conforme a área de intervenção.",
+      "Orientações sobre uso e conservação do sistema aplicado."
+    ],
+    "detail": "A escolha de materiais depende da exposição à água, movimentação, estado da base e uso da área. O escopo precisa ser definido após avaliação; nenhuma solução ou prazo de eliminação da infiltração pode ser garantido apenas por fotos.",
+    "faq": [
+      [
+        "Fotos são suficientes para identificar a infiltração?",
+        "As fotos ajudam a apresentar o problema. A origem pode exigir verificação no local e avaliações complementares."
+      ],
+      [
+        "Qual sistema de impermeabilização será usado?",
+        "A especificação depende do substrato, exposição e condições da área. O sistema deve ser definido na proposta após avaliação."
+      ]
+    ]
+  },
+  {
+    "slug": "obras-corporativas",
+    "name": "Obras corporativas",
+    "title": "Reformas corporativas em Porto Alegre",
+    "short": "Adequação e renovação de espaços comerciais com atenção à rotina de uso.",
+    "intro": "Reformas corporativas precisam conciliar necessidades do espaço, acabamento e operação. Um escopo bem definido facilita o alinhamento entre gestores, usuários e execução.",
+    "photo": "corporativo",
+    "scope": [
+      "Levantamento das necessidades de adequação do espaço.",
+      "Definição de áreas, serviços e acabamentos previstos.",
+      "Planejamento de etapas e acessos conforme a rotina do imóvel.",
+      "Alinhamento das condições de entrega previstas na proposta."
+    ],
+    "detail": "A JW recebe demandas de reformas em edifícios e espaços comerciais em Porto Alegre. Interferências na operação, horários permitidos e exigências do condomínio devem ser considerados antes do início. Projetos e responsabilidades técnicas aplicáveis precisam ser definidos conforme a intervenção.",
+    "faq": [
+      [
+        "A obra pode ser organizada por etapas?",
+        "O faseamento pode ser considerado conforme as condições do imóvel, o escopo e as restrições de operação."
+      ],
+      [
+        "Como solicitar uma proposta para uma reforma comercial?",
+        "Informe o tipo de espaço, a localização e o objetivo da intervenção. Plantas e fotos podem ajudar a preparar a avaliação inicial."
+      ]
+    ]
+  }
+]
